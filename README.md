@@ -106,3 +106,8 @@ observation is explicitly marked unknown, rather than invented.
 The zero-coverage outcome is informative: semantic extraction and canonical
 coordinate identity are not interchangeable. It motivates the next experiment
 in grounded address resolution. Do not interpret these intervals as scores.
+
+## Stage 03 — Canonical coordinate normalization
+[Specification and real results](STAGE03_CANONICAL.md) · [Normalized pilot](canonical-pilot.json)
+Reproduce: python3 canonical_udc.py pilot-details.json canonical-pilot.json.
+Candidate reference labels are separate hypotheses, never verified identities.
