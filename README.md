@@ -111,3 +111,8 @@ in grounded address resolution. Do not interpret these intervals as scores.
 [Specification and real results](STAGE03_CANONICAL.md) · [Normalized pilot](canonical-pilot.json)
 Reproduce: python3 canonical_udc.py pilot-details.json canonical-pilot.json.
 Candidate reference labels are separate hypotheses, never verified identities.
+
+## Stage 04 — Multidimensional graph engine
+[Graph definition](STAGE04_GRAPH.md) · [Real graph JSON](graph-pilot.json).
+Reproduce: python3 graph_engine.py canonical-pilot.json graph-pilot.json.
+81 nodes, 94 typed edges, 33 comparisons; topology is descriptive, not causal.
