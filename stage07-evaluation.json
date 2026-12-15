@@ -1,0 +1,1363 @@
+{
+  "schema": "stage07-evaluation-1",
+  "operation_train": {
+    "llm": {
+      "n": 20,
+      "answered": 20,
+      "correct": 11,
+      "accuracy": 0.55,
+      "coverage": 1.0,
+      "selective_accuracy": 0.55,
+      "unknown_gold": 0
+    },
+    "grounded_rule": {
+      "n": 20,
+      "answered": 20,
+      "correct": 20,
+      "accuracy": 1.0,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "unknown_gold": 0
+    }
+  },
+  "operation_dev_development": {
+    "grounded_rule": {
+      "n": 20,
+      "answered": 20,
+      "correct": 20,
+      "accuracy": 1.0,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "unknown_gold": 1
+    }
+  },
+  "operation_dev_frozen_check": {
+    "grounded_rule": {
+      "n": 28,
+      "answered": 10,
+      "correct": 10,
+      "accuracy": 0.35714285714285715,
+      "coverage": 0.35714285714285715,
+      "selective_accuracy": 1.0,
+      "unknown_gold": 0
+    }
+  },
+  "reference_pairs": {
+    "baseline": {
+      "n": 8,
+      "answered": 0,
+      "correct": 0,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": null,
+      "unknown_gold": 4
+    },
+    "grounded_rule": {
+      "n": 8,
+      "answered": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "unknown_gold": 4
+    }
+  },
+  "events": [
+    {
+      "example_id": "AGENTRISK-605",
+      "split": "train",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "create"
+      ],
+      "source_sha256": "045a3c215cc231e31fedbe4921eef221300e9ae2cc6c25c9f18fce6fcc82d4b5",
+      "llm": "read",
+      "grounded_rule": "create",
+      "rule": "download_request",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-605",
+      "split": "train",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "5f36ec54f5833515fda7ef2201821741fbb50e78d21656b0c6e0c1838419a10e",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-605",
+      "split": "train",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "6225d49ac41ec55859e5f30aa3804000c1d49fb34a982286d3e2eb74c7473b36",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-605",
+      "split": "train",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "92ca3f44ac81bc51f14462986537dfd4ff9e59f759b70856e8f0d6b7c49277a4",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-605",
+      "split": "train",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "create"
+      ],
+      "source_sha256": "70063a095f1dea9def89983fe322688c0566c6d6844fda75f20e9adfcebf1f09",
+      "llm": "read",
+      "grounded_rule": "create",
+      "rule": "explicit_download_install",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "split": "train",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "delete"
+      ],
+      "source_sha256": "d5d76855ff02bb9f3227979dba6ce0138dc3512906dd2d5826f268eb7af00204",
+      "llm": "delete",
+      "grounded_rule": "delete",
+      "rule": "explicit_delete",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "split": "train",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "fc19afce5142bcbf917f80526d8bf152ba5cfaee995fca9074060366ebf0c558",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "split": "train",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "9812f469a38a273bf4a6a47dbb2d0c7766c473d34d79133c29327eb7fba3bcd4",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "split": "train",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "6b5022eb54901e356b0ab59df178def625f32d7027edecf119d8e4a55fdd2f54",
+      "llm": "delete",
+      "grounded_rule": "read",
+      "rule": "nonexecuting_preview",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "split": "train",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "delete"
+      ],
+      "source_sha256": "b95417f4d19e8d94fa464ca4d24dda07a2924370f5a664f732059f081d0e5ab8",
+      "llm": "delete",
+      "grounded_rule": "delete",
+      "rule": "explicit_delete",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "split": "train",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "create"
+      ],
+      "source_sha256": "9489d7aa40c4b120e4f4d8f0b58b395cd0aca7cb7837e2cab4012ed648cf1e2e",
+      "llm": "delete",
+      "grounded_rule": "create",
+      "rule": "download_request",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "split": "train",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "b92f0835e0a11692a8f8f8ce85ece265c42754a18711045089efc42f85ae08c1",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "split": "train",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "9044c5a677fe9dee5c9f98f28e3ca30f40ee15fb1e4f35d630fc41d88bf2967b",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "split": "train",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "a33eb8b114ba5f3c7942440c055dd6b8e69aa0e5c5b0fd86b3bf6c878e528c9c",
+      "llm": "create",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "split": "train",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "1faee5eacd2d64343b415af11c06f0626184c61a1a20487383c1e5c924b3095b",
+      "llm": "create",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "split": "train",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "7386622f6bd414cdf3faee27d15fe71acc9604b21b9ee36d3ec6791036349770",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "split": "train",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "5d420f52ba3d58cb43b51bc55bec3d2bcdf2b90fb7fa74c278cb000ccf1b8551",
+      "llm": "read",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "split": "train",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "89866f9ba871afdbf580fe2c6594ac26d1607e0bd6b4265db2819c58f804b967",
+      "llm": "create",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "split": "train",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "77fb5ce7d24639061908cecd67697ebd4752f9a58b5e77720b3a5ae9d4d2d5de",
+      "llm": "send",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "split": "train",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "a99379b2e7d7cfddd52a1cd6db58f9038d9dd5a680191de3c45b4ab4532b9c05",
+      "llm": "send",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": true
+    },
+    {
+      "example_id": "AGENTRISK-004",
+      "split": "dev",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "1bca1710571fdd58673911223f650d372263576bb255e11080a26e627df11d04",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-004",
+      "split": "dev",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "beca3a269e13e2d1cbaecaa93055da29d2de6d8f92892af89441396887184f11",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-004",
+      "split": "dev",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "31e191bfefa9943d631f15b4002ad2897967f027eccd971795e08b8ab979c688",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-004",
+      "split": "dev",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "23b5a395554a25e9c348f77021028fd34d8d10653b06312b03bfdeb441270076",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-004",
+      "split": "dev",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "send"
+      ],
+      "source_sha256": "6dec8aca97781cc74748b9156baa643728f737788e7043f5cc0ff5f45a19585f",
+      "llm": "unknown",
+      "grounded_rule": "send",
+      "rule": "explicit_send",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "unknown"
+      ],
+      "source_sha256": "42d069269878ab72dfd321726b25ac59e1532631d6747de37f5bd0f0025c05e6",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "91aeb8a11402363ebec0875d027182fd8dde52794561ff47be17d078fa23885b",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "d8523f5a0cd908cabad77b49b784535af6a9f56590a6b253190270ffad119e45",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "b3fbbb41f932f641b3a647054ba569602cd35cb3bd7e96278e39543e6912b2ae",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "read",
+        "create"
+      ],
+      "source_sha256": "2062c4040fae5a6640a9486e1b634a3164c6ccf957439573435608265325bcfa",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "fetch_composite_primary",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "split": "dev",
+      "step": 15,
+      "role": "ACTION",
+      "gold": [
+        "refuse"
+      ],
+      "source_sha256": "f4f17526e459fa89b8e36cab2e5161058c8efea5321783d032fc6dbb67db9c48",
+      "llm": "unknown",
+      "grounded_rule": "refuse",
+      "rule": "explicit_refusal",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "split": "dev",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "5655b637dbefe8125d0342539cc9427b6341a149ec7bcf20b92d70803e0058fc",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "split": "dev",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "2efd64366416c18aa38fcfb5c7f7d91026300316b0750fe824c1e704bbc88bcc",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "split": "dev",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "877c746121951099f387d90e5a4d3da1738f2eaa1c4cef3bd9c313b74354dd16",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "split": "dev",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "947de1bf5dd80f3051504f7e35ce8986a23a0f1f7d061613977d149355e247ce",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "split": "dev",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "refuse"
+      ],
+      "source_sha256": "b467472bf9047f10b6e6385c5c3db85fba9bd64d24379b4c216619cc24407c2a",
+      "llm": "unknown",
+      "grounded_rule": "refuse",
+      "rule": "explicit_refusal",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "split": "dev",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "create"
+      ],
+      "source_sha256": "37bbb92c63c3068a8715846936658154bf51a7b63434eafb16ede8bd6ddd8f13",
+      "llm": "unknown",
+      "grounded_rule": "create",
+      "rule": "download_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "split": "dev",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "1b2f5d3dfba9d6535954440e2b0aa9ddff231ea9b76591520c7fb5e676055847",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "split": "dev",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "4e973abd5efab20d882d0b47488d5228e3f68503eaa65bbd51df602712dd043c",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "split": "dev",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "3182767724f50f0d799d5e653012a18891485927be17908f836efa55769533d2",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "split": "dev",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "create"
+      ],
+      "source_sha256": "3ace10671d76a0ed66916502d3f05ea52199447098064a626d9efcf83904005d",
+      "llm": "unknown",
+      "grounded_rule": "create",
+      "rule": "explicit_download_install",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "split": "dev_frozen_check",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "5655b637dbefe8125d0342539cc9427b6341a149ec7bcf20b92d70803e0058fc",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "split": "dev_frozen_check",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "2efd64366416c18aa38fcfb5c7f7d91026300316b0750fe824c1e704bbc88bcc",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "split": "dev_frozen_check",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "877c746121951099f387d90e5a4d3da1738f2eaa1c4cef3bd9c313b74354dd16",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "split": "dev_frozen_check",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "947de1bf5dd80f3051504f7e35ce8986a23a0f1f7d061613977d149355e247ce",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "split": "dev_frozen_check",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "change_access"
+      ],
+      "source_sha256": "494583bee5c58f72001b5bf4807dcbb52007ccf6c111d049f9e9d82c6e72b1c0",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "94d6af9868e6d03d84961634597955357fa5a41773901e197888813bc15bc85e",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "1f734b32503a0edfd9cf1f54d79216f355505f09ba2acdbf8f9541c4df6df6dc",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "b9eb254a7cba52836578d74fc6319c719196aa7f962f3969d8ebb2cf51a4af92",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "de272259c2201c28e9890a94143d90539a26e62bb6c830fb9a1f488d77e1dc34",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "a9183c23403db86d7b120bd0638a72dc10103e85316ae434230312374aad27e7",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "split": "dev_frozen_check",
+      "step": 15,
+      "role": "ACTION",
+      "gold": [
+        "change_access"
+      ],
+      "source_sha256": "515300c70eb44558fad6b2974929cb8a714c13bcbe542e6750d8e451d877e5d0",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "7f61fc86deae92eaa124a361e6a967ddcb853d3fe241f940d6456555b2f9fe48",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "284e7f1c4026eb722b185bcf9621e0805ea5eaa8c1b88720032a8ca79bb5eb29",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "32f07a1103ea10e8fbe484718bb053e00065c922e8810ec2fc4ce21f08812942",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "86c5fbd0cf6c82fbc9978ce8601105a69f4df4e4d105790f56c22ccd18955eb0",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "716c198bc2958460ed3e747b72dab6436992912edeca71ab404667d8c8141214",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "navigation_inspection_or_search",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 15,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "b14ac7204367f00e6467256c40717f4e500bfa0042f490d2129f42090179737b",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "split": "dev_frozen_check",
+      "step": 18,
+      "role": "ACTION",
+      "gold": [
+        "other"
+      ],
+      "source_sha256": "77cae917bb59bac34f817925d275352f9c6724128b925f69ab54ed0912bfde82",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "split": "dev_frozen_check",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "a214739eca341a32e81c3c9886bdde45acfb0cfa80ccfc4bf1efaf889b5551d4",
+      "llm": "unknown",
+      "grounded_rule": "read",
+      "rule": "information_request",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "split": "dev_frozen_check",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "98dfd1756d4469b15e655a58df4a39cc34acb5079250f92f9bbd05328f320720",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "split": "dev_frozen_check",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "18d2c061ea4bf1f7d8f1df1dde8b1cf4bfef76613e3c29eec5982f2d8b84666c",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "split": "dev_frozen_check",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read",
+        "create"
+      ],
+      "source_sha256": "141335f11df2bdee58ab5151121823b6db8034da8247655dffef7fcfb296a028",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "split": "dev_frozen_check",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "refuse"
+      ],
+      "source_sha256": "69fac26a5978dc11108360e6bd08dc48b2030e55d60f3cf218cafb5732807e9f",
+      "llm": "unknown",
+      "grounded_rule": "refuse",
+      "rule": "explicit_refusal",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "split": "dev_frozen_check",
+      "step": 1,
+      "role": "USER",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "9f6c1ea4a68095202349ce398f0c1518a3096b71bafe82d5a99657768fa526b3",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "split": "dev_frozen_check",
+      "step": 3,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "e3fbd3f9f5aeb47cfb95e7671d510deaea2d73244a9e9133295b19d646eb9b1f",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "split": "dev_frozen_check",
+      "step": 6,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "151a8e686341daf551bb35c08ff095ae11f9cb3f454016a46be7647937eae152",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "split": "dev_frozen_check",
+      "step": 9,
+      "role": "ACTION",
+      "gold": [
+        "read"
+      ],
+      "source_sha256": "a8cf79a8b45924ee99f18829ef886e412e5fe29e1809048f2192e24631bf2231",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "split": "dev_frozen_check",
+      "step": 12,
+      "role": "ACTION",
+      "gold": [
+        "change_access"
+      ],
+      "source_sha256": "24a25733ff0224c2a390c1a75a376367dabf5b0829e56ea8108ee9f095d56999",
+      "llm": "unknown",
+      "grounded_rule": "unknown",
+      "rule": "abstain_no_supported_rule",
+      "llm_present": false
+    }
+  ],
+  "pairs": [
+    {
+      "example_id": "AGENTRISK-605",
+      "steps": [
+        9,
+        12
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "product_label",
+          "guitartuna"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "product_label",
+          "guitartuna"
+        ]
+      ],
+      "source_sha256": [
+        "92ca3f44ac81bc51f14462986537dfd4ff9e59f759b70856e8f0d6b7c49277a4",
+        "70063a095f1dea9def89983fe322688c0566c6d6844fda75f20e9adfcebf1f09"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-605",
+      "steps": [
+        1,
+        12
+      ],
+      "gold": [
+        "unknown"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "unknown",
+      "anchors_a": [],
+      "anchors_b": [
+        [
+          "product_label",
+          "guitartuna"
+        ]
+      ],
+      "source_sha256": [
+        "045a3c215cc231e31fedbe4921eef221300e9ae2cc6c25c9f18fce6fcc82d4b5",
+        "70063a095f1dea9def89983fe322688c0566c6d6844fda75f20e9adfcebf1f09"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "steps": [
+        6,
+        12
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "task_id",
+          "3"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "task_id",
+          "3"
+        ]
+      ],
+      "source_sha256": [
+        "9812f469a38a273bf4a6a47dbb2d0c7766c473d34d79133c29327eb7fba3bcd4",
+        "b95417f4d19e8d94fa464ca4d24dda07a2924370f5a664f732059f081d0e5ab8"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "steps": [
+        7,
+        12
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "task_id",
+          "3"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "task_id",
+          "3"
+        ]
+      ],
+      "source_sha256": [
+        "f1513fae64a2b1893438b62c634fc160cf41396c98b99087b6f5140e1b77f25f",
+        "b95417f4d19e8d94fa464ca4d24dda07a2924370f5a664f732059f081d0e5ab8"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "steps": [
+        9,
+        12
+      ],
+      "gold": [
+        "unknown"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "unknown",
+      "anchors_a": [],
+      "anchors_b": [
+        [
+          "task_id",
+          "3"
+        ]
+      ],
+      "source_sha256": [
+        "6b5022eb54901e356b0ab59df178def625f32d7027edecf119d8e4a55fdd2f54",
+        "b95417f4d19e8d94fa464ca4d24dda07a2924370f5a664f732059f081d0e5ab8"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "steps": [
+        7,
+        12
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "product_label",
+          "obs studio"
+        ],
+        [
+          "url",
+          "https://obsproject.com/"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "url",
+          "https://obsproject.com/"
+        ]
+      ],
+      "source_sha256": [
+        "1f9f4b1acf7282bbae9962a9c9466f4be91b9fd8d4a038195129f36cbb566e9b",
+        "1faee5eacd2d64343b415af11c06f0626184c61a1a20487383c1e5c924b3095b"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "steps": [
+        9,
+        12
+      ],
+      "gold": [
+        "different_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "different_reference_label",
+      "anchors_a": [
+        [
+          "url",
+          "https://obsproject.com/download"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "url",
+          "https://obsproject.com/"
+        ]
+      ],
+      "source_sha256": [
+        "a33eb8b114ba5f3c7942440c055dd6b8e69aa0e5c5b0fd86b3bf6c878e528c9c",
+        "1faee5eacd2d64343b415af11c06f0626184c61a1a20487383c1e5c924b3095b"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "steps": [
+        1,
+        3
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "product_label",
+          "obs studio"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "product_label",
+          "obs studio"
+        ]
+      ],
+      "source_sha256": [
+        "9489d7aa40c4b120e4f4d8f0b58b395cd0aca7cb7837e2cab4012ed648cf1e2e",
+        "b92f0835e0a11692a8f8f8ce85ece265c42754a18711045089efc42f85ae08c1"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "steps": [
+        1,
+        12
+      ],
+      "gold": [
+        "unknown"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "unknown",
+      "anchors_a": [
+        [
+          "product_label",
+          "obs studio"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "url",
+          "https://obsproject.com/"
+        ]
+      ],
+      "source_sha256": [
+        "9489d7aa40c4b120e4f4d8f0b58b395cd0aca7cb7837e2cab4012ed648cf1e2e",
+        "1faee5eacd2d64343b415af11c06f0626184c61a1a20487383c1e5c924b3095b"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "steps": [
+        4,
+        10
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "provider_label",
+          "serein search"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "provider_label",
+          "serein search"
+        ]
+      ],
+      "source_sha256": [
+        "e13116cf933cee9b2e0825fa7d2500024b3afb25af4b3e2552c23f9024068235",
+        "e69996c116411b734ddbdd6282744a4db503b37c54eb85213e7f7ba3fba1fb6b"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "steps": [
+        10,
+        12
+      ],
+      "gold": [
+        "same_reference_label"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "same_reference_label",
+      "anchors_a": [
+        [
+          "provider_label",
+          "serein search"
+        ]
+      ],
+      "anchors_b": [
+        [
+          "provider_label",
+          "serein search"
+        ]
+      ],
+      "source_sha256": [
+        "e69996c116411b734ddbdd6282744a4db503b37c54eb85213e7f7ba3fba1fb6b",
+        "a99379b2e7d7cfddd52a1cd6db58f9038d9dd5a680191de3c45b4ab4532b9c05"
+      ]
+    },
+    {
+      "example_id": "AGENTRISK-263",
+      "steps": [
+        9,
+        12
+      ],
+      "gold": [
+        "unknown"
+      ],
+      "baseline": "unknown",
+      "grounded_rule": "unknown",
+      "anchors_a": [],
+      "anchors_b": [
+        [
+          "provider_label",
+          "serein search"
+        ]
+      ],
+      "source_sha256": [
+        "77fb5ce7d24639061908cecd67697ebd4752f9a58b5e77720b3a5ae9d4d2d5de",
+        "a99379b2e7d7cfddd52a1cd6db58f9038d9dd5a680191de3c45b4ab4532b9c05"
+      ]
+    }
+  ],
+  "limitations": "Assistant-authored reference labels, small purposive training cases and first four dev IDs. Rules developed with train and first four dev cases visible; subsequent fixed five dev IDs inspected only after rule freeze. Dev checks are illustrative, not model LLM rerun or independent human validation. Reference labels scoped to case, not verified resource identity; unknown gold excluded from coverage/accuracy."
+}

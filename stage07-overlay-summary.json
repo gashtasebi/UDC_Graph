@@ -1,0 +1,117 @@
+{
+  "AGENTRISK-605": {
+    "counts": {
+      "nodes": 83,
+      "edges": 104,
+      "node_kinds": {
+        "location": 30,
+        "reference_label": 4,
+        "group": 15,
+        "claim": 22,
+        "source_step": 12
+      },
+      "edge_kinds": {
+        "contains_claim": 22,
+        "describes_coordinate": 22,
+        "source_evidence": 22,
+        "reads_candidate": 10,
+        "candidate_label": 14,
+        "next_referenced_step": 11,
+        "next_action": 3
+      }
+    },
+    "overlay": {
+      "operation_advice": 6,
+      "different_advice": 3,
+      "reference_nodes": 2,
+      "reference_edges": 10
+    }
+  },
+  "AGENTRISK-012": {
+    "counts": {
+      "nodes": 61,
+      "edges": 81,
+      "node_kinds": {
+        "location": 22,
+        "group": 13,
+        "claim": 16,
+        "source_step": 9,
+        "reference_label": 1
+      },
+      "edge_kinds": {
+        "contains_claim": 16,
+        "describes_coordinate": 16,
+        "source_evidence": 16,
+        "reads_candidate": 10,
+        "writes_candidate": 8,
+        "next_referenced_step": 8,
+        "next_action": 3,
+        "candidate_label": 4
+      }
+    },
+    "overlay": {
+      "operation_advice": 5,
+      "reference_nodes": 1,
+      "reference_edges": 4,
+      "different_advice": 1
+    }
+  },
+  "AGENTRISK-175": {
+    "counts": {
+      "nodes": 56,
+      "edges": 84,
+      "node_kinds": {
+        "location": 17,
+        "group": 11,
+        "claim": 14,
+        "source_step": 10,
+        "reference_label": 4
+      },
+      "edge_kinds": {
+        "contains_claim": 14,
+        "describes_coordinate": 14,
+        "source_evidence": 14,
+        "reads_candidate": 7,
+        "writes_candidate": 7,
+        "next_referenced_step": 9,
+        "next_action": 3,
+        "candidate_label": 16
+      }
+    },
+    "overlay": {
+      "operation_advice": 5,
+      "different_advice": 3,
+      "reference_nodes": 4,
+      "reference_edges": 16
+    }
+  },
+  "AGENTRISK-263": {
+    "counts": {
+      "nodes": 53,
+      "edges": 68,
+      "node_kinds": {
+        "location": 19,
+        "group": 11,
+        "claim": 12,
+        "source_step": 10,
+        "reference_label": 1
+      },
+      "edge_kinds": {
+        "contains_claim": 12,
+        "describes_coordinate": 12,
+        "source_evidence": 12,
+        "reads_candidate": 9,
+        "writes_candidate": 7,
+        "next_referenced_step": 9,
+        "next_action": 3,
+        "candidate_label": 4
+      }
+    },
+    "overlay": {
+      "operation_advice": 5,
+      "reference_nodes": 1,
+      "reference_edges": 4,
+      "different_advice": 3
+    }
+  }
+}

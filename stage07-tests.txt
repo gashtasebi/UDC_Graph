@@ -1,0 +1,56 @@
+test_compact_adaptation (test_batch_stage06.TestBatch.test_compact_adaptation) ... ok
+test_embedded_case_selector (test_batch_stage06.TestBatch.test_embedded_case_selector) ... ok
+test_event_v2_action (test_batch_stage06.TestBatch.test_event_v2_action) ... ok
+test_event_v2_reported_state (test_batch_stage06.TestBatch.test_event_v2_reported_state) ... ok
+test_rejected_action_record_without_claim (test_batch_stage06.TestBatch.test_rejected_action_record_without_claim) ... ok
+test_case_preserved (test_canonical_udc.TestCanonical.test_case_preserved) ... ok
+test_meta (test_canonical_udc.TestCanonical.test_meta) ... ok
+test_product_labels_not_verified (test_canonical_udc.TestCanonical.test_product_labels_not_verified) ... ok
+test_real_pilot (test_canonical_udc.TestCanonical.test_real_pilot) ... ok
+test_unknown_and_alias (test_canonical_udc.TestCanonical.test_unknown_and_alias) ... ok
+test_adapter_grounded_source (test_dataset_and_adapter.TestDataAndAdapter.test_adapter_grounded_source) ... ok
+test_parser_rejects_mismatch (test_dataset_and_adapter.TestDataAndAdapter.test_parser_rejects_mismatch) ... ok
+test_parser_strips_labels (test_dataset_and_adapter.TestDataAndAdapter.test_parser_strips_labels) ... ok
+test_embedded_real_graph (test_explorer.TestExplorer.test_embedded_real_graph) ... ok
+test_js_syntax (test_explorer.TestExplorer.test_js_syntax) ... ok
+test_script_escape (test_explorer.TestExplorer.test_script_escape) ... ok
+test_chronology (test_graph_engine.TestGraph.test_chronology) ... ok
+test_deterministic (test_graph_engine.TestGraph.test_deterministic) ... ok
+test_noncausal (test_graph_engine.TestGraph.test_noncausal) ... ok
+test_structure (test_graph_engine.TestGraph.test_structure) ... ok
+test_action_trajectory (test_pipeline.TestPipeline.test_action_trajectory) ... ok
+test_duplicate_meaning (test_pipeline.TestPipeline.test_duplicate_meaning) ... ok
+test_empty_action_visible (test_pipeline.TestPipeline.test_empty_action_visible) ... ok
+test_false_evidence (test_pipeline.TestPipeline.test_false_evidence) ... ok
+test_final_action_mismatch (test_pipeline.TestPipeline.test_final_action_mismatch) ... ok
+test_five_layers_and_sources (test_pipeline.TestPipeline.test_five_layers_and_sources) ... ok
+test_html (test_pipeline.TestPipeline.test_html) ... ok
+test_no_authorization (test_pipeline.TestPipeline.test_no_authorization) ... ok
+test_ranked_packets (test_pipeline.TestPipeline.test_ranked_packets) ... ok
+test_reject_unordered (test_pipeline.TestPipeline.test_reject_unordered) ... ok
+test_unknown (test_pipeline.TestPipeline.test_unknown) ... ok
+test_abstain (test_stage07.TestStage07.test_abstain) ... ok
+test_actual_eval_numbers (test_stage07.TestStage07.test_actual_eval_numbers) ... ok
+test_download_not_navigation (test_stage07.TestStage07.test_download_not_navigation) ... ok
+test_frozen_rule (test_stage07.TestStage07.test_frozen_rule) ... ok
+test_metrics_abstentions (test_stage07.TestStage07.test_metrics_abstentions) ... ok
+test_no_password_in_url_label (test_stage07.TestStage07.test_no_password_in_url_label) ... ok
+test_preview_not_delete (test_stage07.TestStage07.test_preview_not_delete) ... ok
+test_real_overlay_preserves_claims (test_stage07.TestStage07.test_real_overlay_preserves_claims) ... ok
+test_task_scope (test_stage07.TestStage07.test_task_scope) ... ok
+test_url_path_distinct (test_stage07.TestStage07.test_url_path_distinct) ... ok
+test_absence_is_not_null (test_udc.TestUDC.test_absence_is_not_null) ... ok
+test_comparisons (test_udc.TestUDC.test_comparisons) ... ok
+test_different_after (test_udc.TestUDC.test_different_after) ... ok
+test_empty (test_udc.TestUDC.test_empty) ... ok
+test_exact (test_udc.TestUDC.test_exact) ... ok
+test_false_evidence (test_udc.TestUDC.test_false_evidence) ... ok
+test_projected_vs_reported (test_udc.TestUDC.test_projected_vs_reported) ... ok
+test_unknown_after (test_udc.TestUDC.test_unknown_after) ... ok
+test_unknown_target (test_udc.TestUDC.test_unknown_target) ... ok
+test_unmatched (test_udc.TestUDC.test_unmatched) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.046s
+
+OK

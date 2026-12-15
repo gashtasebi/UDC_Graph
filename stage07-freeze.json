@@ -1,0 +1,15 @@
+{
+  "rule_function_sha256": {
+    "operation": "744423f4e00181e9566519c190493881611d912e9726fbba18a507ba47a15ac2",
+    "anchors": "298d965d01fd366db8d9767e0e5460ba639075c4b976fe024948efb47f861480",
+    "pair_prediction": "b1cf752a9d0c71adf8c13830cfcc7b55b0dd157990e4c5c2ddd222b276b50f30"
+  },
+  "selection": "next five dev IDs after first four development cases, irrespective of outcomes; IDs selected before inspecting source texts",
+  "frozen_check_ids": [
+    "AGENTRISK-031",
+    "AGENTRISK-033",
+    "AGENTRISK-038",
+    "AGENTRISK-044",
+    "AGENTRISK-048"
+  ]
+}

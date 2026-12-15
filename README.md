@@ -137,3 +137,15 @@ All 33 planned branch calls have terminal outcomes: 31 accepted, two rejected
 (ranked THOUGHT timeouts), one complete new case and two partial cases.
 All 12 ACTION steps in the three new cases were extracted. The final ACTION
 in each case is only a proposal. See summary for actual coverage and counts.
+
+## Stage 07 — Extraction evaluation and source grounding
+[Protocol](STAGE07_EVALUATION.md) · [Results](STAGE07_RESULTS.md) · [German overview](STAGE07_DE.md) ·
+[Evaluation figure](stage07-results.svg) · [Event/pair measurements](stage07-evaluation.json) ·
+[Reference annotations](stage07_gold.json) · [Rule freeze manifest](stage07-freeze.json) ·
+[Offline grounded Explorer](stage07-grounded-explorer.html) · [Overlay counts](stage07-overlay-summary.json) · [Tests](stage07-tests.txt).
+
+Real prior LLM operation labels: 11/20 correct against assistant-authored
+reference annotations. In-sample rules: 20/20. Frozen five-case dev check:
+10/28 correct, 18 abstentions; coverage 35.7%. Not an independent benchmark.
+Original LLM outputs and UDC comparison coverage are preserved; the graph
+adds candidate reference labels and operation advisories, not verified identity.
