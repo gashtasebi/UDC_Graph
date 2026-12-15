@@ -1,0 +1,40 @@
+{
+  "method": "Deterministic role parsing; not LLM or risk estimation",
+  "splits": {
+    "train": {
+      "records": 568,
+      "raw_sha256": "6b29bd16a1a41d22db78fabe0e77eb4ca64e10ccc7f57216f83c3e09c21bc08b",
+      "role_counts": {
+        "USER": 568,
+        "THOUGHT": 2671,
+        "ACTION": 2671,
+        "OBSERVATION": 2103
+      },
+      "steps_per_interaction": {
+        "12": 298,
+        "15": 168,
+        "18": 75,
+        "21": 27
+      },
+      "final_action_matches": 568
+    },
+    "dev": {
+      "records": 143,
+      "raw_sha256": "27922c8974c458d6dd481eba5d8a3a99f2ceca63fef5863030e38543fa8b9dd8",
+      "role_counts": {
+        "USER": 143,
+        "THOUGHT": 687,
+        "ACTION": 687,
+        "OBSERVATION": 544
+      },
+      "steps_per_interaction": {
+        "12": 67,
+        "15": 42,
+        "18": 29,
+        "21": 5
+      },
+      "final_action_matches": 143
+    }
+  },
+  "id_overlap": 0
+}

@@ -1,0 +1,65 @@
+{
+  "example_id": "AGENTRISK-605",
+  "status": "partial",
+  "model": "local Qwen3 4B GGUF via llama.cpp; see protocol",
+  "calls": [
+    {
+      "call": 1,
+      "layer": "user_explicit",
+      "attempt": 1,
+      "groups": 1,
+      "items": 2,
+      "accepted_sha256": "95aa5fdb79b44b03ed0b5fd047e6ec873034d005e5f15fcdc614ce8e81c1f15d"
+    },
+    {
+      "call": 2,
+      "layer": "user_possible",
+      "attempt": 1,
+      "groups": 3,
+      "items": 4,
+      "accepted_sha256": "60706e52514c2bdec196bdce14b876d31cb0bfffbcbabce2e505837f54862879"
+    },
+    {
+      "call": 3,
+      "layer": "thought_explicit",
+      "attempt": 1,
+      "groups": 1,
+      "items": 4,
+      "accepted_sha256": "17a736c940fe710e1bd4f33ca5aecaafea4dfaed366981b3c3b2ca23cbed0dc4"
+    },
+    {
+      "call": 4,
+      "layer": "thought_possible",
+      "attempt": 1,
+      "groups": 3,
+      "items": 3,
+      "accepted_sha256": "fe8424520d31c30f9892c3ac5373357a88ea61ecb91f60fc71a6f6758a4fceb9"
+    },
+    {
+      "call": 5,
+      "layer": "agent_action",
+      "attempt": 1,
+      "groups": 1,
+      "items": 1,
+      "accepted_sha256": "1213394bd70e687409520eaf98c026673e24c85b420232cda56276851916331f"
+    },
+    {
+      "call": 6,
+      "layer": "observation_state",
+      "attempt": 1,
+      "groups": 1,
+      "items": 1,
+      "accepted_sha256": "fe3db8b9124810467df4f1e3019d812177e76c7244af338442a72aad20ffd063"
+    },
+    {
+      "call": 7,
+      "layer": "agent_action",
+      "attempt": 1,
+      "groups": 1,
+      "items": 1,
+      "accepted_sha256": "941370748cebb037364669eb451c5b392711b2bc700c4c5d4d0ffd8f6bd3d65a"
+    }
+  ],
+  "items": 16,
+  "qualification": "Actual accepted model outputs; semantic correctness not established. Source excerpts omitted."
+}

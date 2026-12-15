@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/
+data/processed/
+models/
+*.gguf
+.DS_Store
+results/pilot/
+results/pilot-v2/
+results/local/
