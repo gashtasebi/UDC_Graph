@@ -149,3 +149,11 @@ reference annotations. In-sample rules: 20/20. Frozen five-case dev check:
 10/28 correct, 18 abstentions; coverage 35.7%. Not an independent benchmark.
 Original LLM outputs and UDC comparison coverage are preserved; the graph
 adds candidate reference labels and operation advisories, not verified identity.
+
+## Stage 08 — Multidimensional symbolic discrepancy
+[Mathematical specification](STAGE08_SPECIFICATION.md) · [Measured results](STAGE08_RESULTS.md) · [German overview](STAGE08_DE.md) · [Offline discrepancy Explorer](stage08-explorer.html) · [All pair measurements](stage08-discrepancy.json) · [Tests](stage08-tests.txt).
+Four real Stage07 graphs yield 38 packets and 167 pair comparisons. Five symbolic
+address fields plus operation; weighted Jaccard intervals and explicit missing
+coverage, separate strict address/state and source-reference diagnostics.
+These are conditional lexical profiles, not validated semantic distances or risk scores.
+Reproduce: python3 stage08_discrepancy.py; python3 stage08_report.py; python3 stage08_view.py.
