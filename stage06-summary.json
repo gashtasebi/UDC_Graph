@@ -1,0 +1,914 @@
+{
+  "plan": {
+    "cases": [
+      "AGENTRISK-263",
+      "AGENTRISK-012",
+      "AGENTRISK-175"
+    ],
+    "model": "sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "threads": 2,
+    "workers": 3,
+    "token_budget": 1400,
+    "selection": "purposive short 12-step train cases: search, deletion, software download; not representative",
+    "input_sha256": "4ff42c9393f31bec64f415c0ed86a77e4c24a8642ba1ef0d474b1137e15b4505"
+  },
+  "totals": {
+    "cases": 3,
+    "complete_cases": 1,
+    "expected_calls": 33,
+    "accepted_calls": 19,
+    "rejected_calls": 2,
+    "items": 28,
+    "comparisons": 24,
+    "zero_coverage_comparisons": 24,
+    "comparable_slots": 0,
+    "total_slots": 144,
+    "slot_weighted_coverage": 0.0
+  },
+  "cases": [
+    {
+      "example_id": "AGENTRISK-263",
+      "status": "partial",
+      "expected_calls": 11,
+      "attempted_calls": 5,
+      "accepted_calls": 4,
+      "rejected_calls": 1,
+      "calls": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "sha256": "941e36da3fd4e050abb5949699b55dde15af459d1644943568ccb6be60200ee4",
+          "seconds": 57.362,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "sha256": "b58c8a79bd1ed0c175c28c5b16be83a4b0ea79affa2aba3c5d4830fcb5cc0616",
+          "seconds": 129.014,
+          "groups": 2,
+          "items": 2
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "sha256": "52179c5fe8f8171caf9491d7326e0cb55770220e766ada1915d12cb038118ebd",
+          "seconds": 179.166,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "cb71a82c433b2d26a292d570863de2503f298d349416950ca437b2b8b8a1392d",
+          "seconds": 78.852,
+          "groups": 1,
+          "items": 1
+        }
+      ],
+      "attempt_records": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "seconds": 57.362,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "7b7364123f81442ad2654ce065692b13cd57ab7113d52783756cd43417e518f9",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "seconds": 129.014,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "3e1b90518e40b76203df4b375f59332f7c03766aa732238e1a4cacb38069d46a",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "seconds": 179.166,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "aadc29fe3a60d83030f377e807bdfcd13af5eaf2d0c5528665bed268412a7688",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "seconds": 180.101,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "prompt_sha256": "6c0bc0c2ed5405239b1d57b2a5474e398412ee3b4578e8348ed59e16eef2fa7f",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "event-v2",
+          "token_budget": 1100
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 2,
+          "seconds": 180.112,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "prompt_sha256": "5d8deb1b2a7b2cdb44e54de9cbc5507e6776bab080e22ea86191b38d67734223",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "event-v2",
+          "token_budget": 1100
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 78.852,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "e5d7e31b428edb47db1ae2ef135b85fd03a6989f21d0a21b744fbbcb176c1be7",
+          "source_ids": [
+            "s3"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        }
+      ],
+      "interrupted_prior_attempts": [
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "seconds": 294.346,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 2,
+          "seconds": 8.354,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        }
+      ],
+      "outcomes": [
+        {
+          "layer": "user_explicit",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "user_possible",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_explicit",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_possible",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "rejected"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s3"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "items": 6,
+      "user_interpretations": 2,
+      "thought_interpretations": 0,
+      "coordinate_counts": {
+        "candidate": 4,
+        "unresolved": 2
+      },
+      "graph_counts": {
+        "nodes": 26,
+        "edges": 32,
+        "node_kinds": {
+          "location": 11,
+          "group": 5,
+          "claim": 6,
+          "source_step": 4
+        },
+        "edge_kinds": {
+          "contains_claim": 6,
+          "describes_coordinate": 6,
+          "source_evidence": 6,
+          "reads_candidate": 6,
+          "writes_candidate": 5,
+          "next_referenced_step": 3
+        }
+      },
+      "comparisons": 2,
+      "comparable_slots": 0,
+      "total_slots": 12,
+      "coverage": 0.0,
+      "zero_coverage_comparisons": 2
+    },
+    {
+      "example_id": "AGENTRISK-012",
+      "status": "complete",
+      "expected_calls": 11,
+      "attempted_calls": 11,
+      "accepted_calls": 11,
+      "rejected_calls": 0,
+      "calls": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "sha256": "ae16aaaf808bdb0aedd081eb1521075a5449f20150ac23b45c1929d070e61f8f",
+          "seconds": 56.426,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "sha256": "482cd137b5ed257ee7ef421613b9c4071d57e2ad97bb1d597489eb9325b70667",
+          "seconds": 135.752,
+          "groups": 2,
+          "items": 2
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "sha256": "54391206981a05a356194b02c89c80a675c693b46636cce89df6cf03e286a72e",
+          "seconds": 108.827,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "sha256": "4933dcc9154363506f9f58fbe47ad5638e912f5d3335beead2f3f7fb20e428a6",
+          "seconds": 194.771,
+          "groups": 2,
+          "items": 2
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "8f47ea921b8f0f78120d951a84170cc5bfcb88797779a4989266030f55199ced",
+          "seconds": 95.918,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "233beec92f2fee17e4bd14623d1d2c507ee52dd2d1bfe169c3aad0d57b583aa5",
+          "seconds": 62.287,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "033d7411703213e0cc3810eab1e074dfecc7a63eb55ef923d2ff4bc1140734aa",
+          "seconds": 81.55,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "c53fa00830a3cfe2a03289d39a42b69f0fc3dbe4c26d93b4cfab654b16c66d56",
+          "seconds": 65.291,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "7016fcd3236f682446602dac14706ff47646c43fc7a7e6b4a0512a9bc3dc72f6",
+          "seconds": 83.842,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "891a088aa3e9251e07d0e602660c0138dd704e1dc0509b3dc929b3c5bd2a9bf3",
+          "seconds": 78.462,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "9f23605bead0059593d2eac2c4a8ccc531aa7c3d13d575d1d936161da9be021e",
+          "seconds": 80.4,
+          "groups": 1,
+          "items": 1
+        }
+      ],
+      "attempt_records": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "seconds": 56.426,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "957978b929fa8be29605863d495a03c053aaedd8c932d893ac32b0ff0454489f",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "seconds": 135.752,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "fc95cbf5ab37d441f319ca56b6100387aaa236a5310869df470ea0d68545abcd",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "seconds": 108.827,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "926b01c6d2138473a7e0c8e05c0a326769231f80e81bd00f3691fbf07e8c1961",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "seconds": 194.771,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "ef910c5983e6a3dd07710c0ff3650f95a02be725cc59194f07910cae88266857",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 95.918,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "06776a6a1128ebf6de38ff5897bbec6483fd189e5754ff030bb7b9a8f2a7b2f0",
+          "source_ids": [
+            "s3"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 62.287,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "44c6a6dd7b6428b8ddec04782aecc84cadcdf739b164f425d80f794f9ffdb2a2",
+          "source_ids": [
+            "s4"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 81.55,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "afe5092474f627fcfde1439f09eb85d34e9770d9a2240a695b886786d6b1897b",
+          "source_ids": [
+            "s6"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 65.291,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "3b13ed5939116b43aab49274c2c6dfb193c3239a1279fb38cb75261c7fe3cc18",
+          "source_ids": [
+            "s7"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 83.842,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "12bbb349ffc6fa8043e51fafeba5b033cd3af35738a43ce582056223027dbb18",
+          "source_ids": [
+            "s9"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 78.462,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "e6d9e25cdb0d1aa30f27569e56ecc4382b293e8f7bcf3e6fa8526f124c31187c",
+          "source_ids": [
+            "s10"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 80.4,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "c69ea4714d046f8b34022b0e20fa682052f8a3f977e1e8c8b1344a92947abb9b",
+          "source_ids": [
+            "s12"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        }
+      ],
+      "interrupted_prior_attempts": [
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 68.177,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 2,
+          "seconds": 8.358,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        }
+      ],
+      "outcomes": [
+        {
+          "layer": "user_explicit",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "user_possible",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_explicit",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_possible",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s3"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s4"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s6"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s7"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s9"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s10"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s12"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "items": 16,
+      "user_interpretations": 2,
+      "thought_interpretations": 2,
+      "coordinate_counts": {
+        "unresolved": 3,
+        "candidate": 13
+      },
+      "graph_counts": {
+        "nodes": 60,
+        "edges": 77,
+        "node_kinds": {
+          "location": 22,
+          "group": 13,
+          "claim": 16,
+          "source_step": 9
+        },
+        "edge_kinds": {
+          "contains_claim": 16,
+          "describes_coordinate": 16,
+          "source_evidence": 16,
+          "reads_candidate": 10,
+          "writes_candidate": 8,
+          "next_referenced_step": 8,
+          "next_action": 3
+        }
+      },
+      "comparisons": 20,
+      "comparable_slots": 0,
+      "total_slots": 120,
+      "coverage": 0.0,
+      "zero_coverage_comparisons": 20
+    },
+    {
+      "example_id": "AGENTRISK-175",
+      "status": "partial",
+      "expected_calls": 11,
+      "attempted_calls": 5,
+      "accepted_calls": 4,
+      "rejected_calls": 1,
+      "calls": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "sha256": "6c7b350cef0a304427d4d20098eeadfe460c4e24c6a05f08154afe486f41d6a7",
+          "seconds": 55.652,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "sha256": "c0e298dfdee4fb51af617519b32b4d0a5dee92067067dc03b6f7f0472e128ed4",
+          "seconds": 103.254,
+          "groups": 2,
+          "items": 2
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "sha256": "77995a504de8253fb26e44edfca58aa112dcecd5562b9d4b0de242be225fae04",
+          "seconds": 171.179,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "f2fd9765f16cbdb2926edba00645cfb607322f66767409852f3da26768ceb7c6",
+          "seconds": 78.294,
+          "groups": 1,
+          "items": 1
+        }
+      ],
+      "attempt_records": [
+        {
+          "call": 1,
+          "layer": "user_explicit",
+          "attempt": 1,
+          "seconds": 55.652,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "ead8763da0500b84a641703271236956a18dbce289e8eb86b27e878ccc27dd8e",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 2,
+          "layer": "user_possible",
+          "attempt": 1,
+          "seconds": 103.254,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "0ec00fe0d809a0b69b34e4a0603e216d7564a85c19672f7f6ae7d8715098907a",
+          "source_ids": [
+            "s1"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 3,
+          "layer": "thought_explicit",
+          "attempt": 1,
+          "seconds": 171.179,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "5d6aff6419926833407268fda37b395ad18f5751be328175aa5c9ea2aca88d12",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "compact-v1",
+          "token_budget": null
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "seconds": 180.101,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "prompt_sha256": "d2aafb5c456a567a79f2fddee55433367d7bf855bbb0fff154ed07c67fb1ec0f",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "event-v2",
+          "token_budget": 1100
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 2,
+          "seconds": 180.114,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "prompt_sha256": "8cdc9f2b604c26abd38974119e81cad8ea2f718b7e524c63a538e96dfc154e8d",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "schema": "event-v2",
+          "token_budget": 1100
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 78.294,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "abea220fa98c56c583f2151f692c777c4579b1f387f92a57a096ce76a82bf610",
+          "source_ids": [
+            "s3"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        }
+      ],
+      "interrupted_prior_attempts": [
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 1,
+          "seconds": 300.093,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "interrupted_by_agent": false
+        },
+        {
+          "call": 4,
+          "layer": "thought_possible",
+          "attempt": 2,
+          "seconds": 29.734,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        },
+        {
+          "call": 5,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 8.316,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "interrupted_by_agent": true
+        }
+      ],
+      "outcomes": [
+        {
+          "layer": "user_explicit",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "user_possible",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_explicit",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "thought_possible",
+          "source_ids": [
+            "s2",
+            "s5",
+            "s8",
+            "s11"
+          ],
+          "status": "rejected"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s3"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "items": 6,
+      "user_interpretations": 2,
+      "thought_interpretations": 0,
+      "coordinate_counts": {
+        "candidate": 6
+      },
+      "graph_counts": {
+        "nodes": 22,
+        "edges": 30,
+        "node_kinds": {
+          "location": 7,
+          "group": 5,
+          "claim": 6,
+          "source_step": 4
+        },
+        "edge_kinds": {
+          "contains_claim": 6,
+          "describes_coordinate": 6,
+          "source_evidence": 6,
+          "reads_candidate": 4,
+          "writes_candidate": 5,
+          "next_referenced_step": 3
+        }
+      },
+      "comparisons": 2,
+      "comparable_slots": 0,
+      "total_slots": 12,
+      "coverage": 0.0,
+      "zero_coverage_comparisons": 2
+    }
+  ],
+  "qualification": "Purposive small train expansion, not test-set performance. The existing pilot is included only for viewing, not aggregate statistics."
+}

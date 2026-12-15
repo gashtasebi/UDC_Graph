@@ -124,3 +124,10 @@ The embedded AGENTRISK-605 graph has 81 nodes and 94 edges. Switch any three of 
 symbolic components, rotate, zoom, filter ranks/layers/time, inspect evidence and
 load another generated graph JSON. Rendered distances are visual, not semantic.
 Rebuild: python3 build_explorer.py graph-pilot.json udc-explorer.html.
+
+## Stage 06 — Expanded batch experiment
+[Protocol and reproduction](STAGE06_BATCH.md) · [Actual batch result](stage06-summary.json) ·
+[Batch graph Explorer](udc-batch-explorer.html) · [Results figure](stage06-results.svg).
+The batch viewer contains the prior pilot and three additional real train examples;
+each case status is explicit. Download HTML and open locally. Accepted model calls
+are not evidence of semantic correctness; failure/unknown coverage is retained.

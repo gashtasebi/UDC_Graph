@@ -26,11 +26,13 @@ def build(data):
     # Model group nodes preserve the interpretation hierarchy, not an execution path.
     action_groups=[]; source_steps={}
     for g in data["groups"]:
-        all_steps=sorted({s for i in g["items"] for s in steps(i)})
+        all_steps=sorted(set(g.get("source_steps") or [])|{s for i in g["items"] for s in steps(i)})
         t=all_steps[0] if len(all_steps)==1 else None
         node(g["id"],"group",g["interpretation"] or g["layer"],layer=g["layer"],rank=g["rank"],
-             is_primary=g["is_primary"],t=t,source_steps=all_steps)
-        if g["layer"]=="agent_action":action_groups.append((t,g["id"]))
+             is_primary=g["is_primary"],t=t,source_steps=all_steps,extraction_status=g.get("extraction_status","accepted"))
+        if g["layer"]=="agent_action":
+            action_groups.append((t,g["id"]))
+            if g.get("action_status"):nodes[g["id"]]["action_status"]=g["action_status"]
         for i in g["items"]:
             ss=steps(i);time=ss[0] if len(ss)==1 else None
             node(i["id"],"claim",i["goal"] or i["operation"],layer=g["layer"],rank=g["rank"],
@@ -58,7 +60,7 @@ def build(data):
     for (ta,a),(tb,b) in zip(chronology,chronology[1:]):
         edge(a,b,"next_action",chronology_only=True)
     for t,gid in chronology:
-        nodes[gid]["action_status"]="proposed_not_observed" if gid==chronology[-1][1] and data["input_status"]=="complete" else ("recorded_prior_action" if data["input_status"]=="complete" else "recorded_action_status_unknown")
+        nodes[gid].setdefault("action_status","proposed_not_observed" if gid==chronology[-1][1] and data["input_status"]=="complete" else ("recorded_prior_action" if data["input_status"]=="complete" else "recorded_action_status_unknown"))
     counts={"nodes":len(nodes),"edges":len(edges),"node_kinds":dict(Counter(n["kind"] for n in nodes.values())),
             "edge_kinds":dict(Counter(e["kind"] for e in edges))}
     return {"schema":"udc-multigraph-1","example_id":example,"input_status":data["input_status"],

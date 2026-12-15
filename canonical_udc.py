@@ -71,7 +71,7 @@ def normalize(data):
                           "evidence":item["evidence"]})
         groups.append({"id":gid,"layer":group["layer"],"call":group["call"],"rank":group.get("rank"),
                        "is_primary":group.get("is_primary",False),"interpretation":g.get("interpretation"),
-                       "ordering_reason":g.get("ordering_reason"),"items":items})
+                       "ordering_reason":g.get("ordering_reason"),"source_steps":group.get("source_steps"),"extraction_status":group.get("extraction_status","accepted"),"action_status":group.get("action_status"),"items":items})
     counts=Counter(i["coordinate_status"] for g in groups for i in g["items"])
     def comparison_items(g):
         # Unknown/nonlocation claims must not align as if verified addresses.
