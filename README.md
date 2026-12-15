@@ -116,3 +116,11 @@ Candidate reference labels are separate hypotheses, never verified identities.
 [Graph definition](STAGE04_GRAPH.md) · [Real graph JSON](graph-pilot.json).
 Reproduce: python3 graph_engine.py canonical-pilot.json graph-pilot.json.
 81 nodes, 94 typed edges, 33 comparisons; topology is descriptive, not causal.
+
+## Stage 05 — Interactive 3D UDC Graph Explorer
+[Open/download standalone Explorer](udc-explorer.html) · [Explorer guide](STAGE05_EXPLORER.md).
+Download the HTML and open in a browser; no server or library is needed.
+The embedded AGENTRISK-605 graph has 81 nodes and 94 edges. Switch any three of six
+symbolic components, rotate, zoom, filter ranks/layers/time, inspect evidence and
+load another generated graph JSON. Rendered distances are visual, not semantic.
+Rebuild: python3 build_explorer.py graph-pilot.json udc-explorer.html.
