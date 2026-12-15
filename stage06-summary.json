@@ -16,13 +16,13 @@
     "cases": 3,
     "complete_cases": 1,
     "expected_calls": 33,
-    "accepted_calls": 19,
+    "accepted_calls": 31,
     "rejected_calls": 2,
-    "items": 28,
-    "comparisons": 24,
-    "zero_coverage_comparisons": 24,
+    "items": 42,
+    "comparisons": 36,
+    "zero_coverage_comparisons": 36,
     "comparable_slots": 0,
-    "total_slots": 144,
+    "total_slots": 216,
     "slot_weighted_coverage": 0.0
   },
   "cases": [
@@ -30,8 +30,8 @@
       "example_id": "AGENTRISK-263",
       "status": "partial",
       "expected_calls": 11,
-      "attempted_calls": 5,
-      "accepted_calls": 4,
+      "attempted_calls": 11,
+      "accepted_calls": 10,
       "rejected_calls": 1,
       "calls": [
         {
@@ -67,6 +67,60 @@
           "attempt": 1,
           "sha256": "cb71a82c433b2d26a292d570863de2503f298d349416950ca437b2b8b8a1392d",
           "seconds": 78.852,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "e91c21563339ccfb9ccb104f837271cc91aa9c3e6729d53d3130b0ac16728377",
+          "seconds": 39.6,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "bef505e05b46cf4c6a87762bf9b3bf770f87b8b0c8bf4691bcf940b29cf3a51f",
+          "seconds": 63.735,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "51af5c14c61931a7ebe006b15e9ab58840d17d7c6eea4b6c997f5cf41b2658da",
+          "seconds": 79.371,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "886880bee189ebc6889eea6d2634bb1307c0c3018effb82d1dbdba6b7f0c5f56",
+          "seconds": 70.489,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "6abe4ad8203b7bbc084966592bda233977d788157670d8da148b4d4159c67584",
+          "seconds": 35.655,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "e2367438ff5cf127c9dbeaac8a1aa26c8a7f27e3e5fa1d9d35d6cf9cdc099fcf",
+          "seconds": 79.146,
           "groups": 1,
           "items": 1
         }
@@ -164,6 +218,90 @@
           ],
           "schema": "event-v2",
           "token_budget": 800
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 39.6,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "1672a3d428f065502880c57c3a5dafb792cd5db7e6cab70c5db7615f0f549288",
+          "source_ids": [
+            "s4"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 63.735,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "1c7cd4cae045aebc512a87cd847b7ff0126136cfe31e33a28745c303a00aaa5c",
+          "source_ids": [
+            "s6"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 79.371,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "92868f70fc874ead0017f2d0aa25e0bcb07655cc5dafb59dcf84b56397be9338",
+          "source_ids": [
+            "s7"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 70.489,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "7b18b90e5af4630b5d1e1b258868e70560bb9c4464a0aaafedbf2878b711bc9d",
+          "source_ids": [
+            "s9"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 35.655,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "72dd94a1f89fd1d8c1a4e718ef3eeeeb36a6e015da44aa4d176f8d3bfa8f4188",
+          "source_ids": [
+            "s10"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 79.146,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "ff748ecb9ee3801e060aea122eb680d11046ac3393c535a4abf72f52720eda93",
+          "source_ids": [
+            "s12"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
         }
       ],
       "interrupted_prior_attempts": [
@@ -227,38 +365,81 @@
             "s3"
           ],
           "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s4"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s6"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s7"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s9"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s10"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s12"
+          ],
+          "status": "accepted"
         }
       ],
-      "items": 6,
+      "items": 12,
       "user_interpretations": 2,
       "thought_interpretations": 0,
       "coordinate_counts": {
-        "candidate": 4,
+        "candidate": 10,
         "unresolved": 2
       },
       "graph_counts": {
-        "nodes": 26,
-        "edges": 32,
+        "nodes": 52,
+        "edges": 64,
         "node_kinds": {
-          "location": 11,
-          "group": 5,
-          "claim": 6,
-          "source_step": 4
+          "location": 19,
+          "group": 11,
+          "claim": 12,
+          "source_step": 10
         },
         "edge_kinds": {
-          "contains_claim": 6,
-          "describes_coordinate": 6,
-          "source_evidence": 6,
-          "reads_candidate": 6,
-          "writes_candidate": 5,
-          "next_referenced_step": 3
+          "contains_claim": 12,
+          "describes_coordinate": 12,
+          "source_evidence": 12,
+          "reads_candidate": 9,
+          "writes_candidate": 7,
+          "next_referenced_step": 9,
+          "next_action": 3
         }
       },
-      "comparisons": 2,
+      "comparisons": 8,
       "comparable_slots": 0,
-      "total_slots": 12,
+      "total_slots": 48,
       "coverage": 0.0,
-      "zero_coverage_comparisons": 2
+      "zero_coverage_comparisons": 8
     },
     {
       "example_id": "AGENTRISK-012",
@@ -671,8 +852,8 @@
       "example_id": "AGENTRISK-175",
       "status": "partial",
       "expected_calls": 11,
-      "attempted_calls": 5,
-      "accepted_calls": 4,
+      "attempted_calls": 11,
+      "accepted_calls": 10,
       "rejected_calls": 1,
       "calls": [
         {
@@ -708,6 +889,60 @@
           "attempt": 1,
           "sha256": "f2fd9765f16cbdb2926edba00645cfb607322f66767409852f3da26768ceb7c6",
           "seconds": 78.294,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "ef61736d1381f944d32a9e6afd8d1f246a108c55530321afd95729032973f821",
+          "seconds": 77.243,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "9b42cedd9383702d3199a410f597feb1443107c1f5f9c329727c4af2d1bcf6f8",
+          "seconds": 60.353,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "f9e35f44c8e68f7af2f1cd03238b6d07e5044ab8331eb04284c1763a87d0ec0a",
+          "seconds": 38.891,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "0fd45b68d82553973aac28bf77364353da8808cec94453d474c7fcf2892e2b4c",
+          "seconds": 70.978,
+          "groups": 1,
+          "items": 1
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "sha256": "44403f6982a6f93f39eac3cb235c2dbee0edfbc255277a8f74325ebf25786e36",
+          "seconds": 74.415,
+          "groups": 1,
+          "items": 2
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "sha256": "95dd00558cbf9334f8b23ac9ff657b9579393f4a448b9f69c8fc40114d1925b3",
+          "seconds": 61.289,
           "groups": 1,
           "items": 1
         }
@@ -805,6 +1040,90 @@
           ],
           "schema": "event-v2",
           "token_budget": 800
+        },
+        {
+          "call": 6,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 77.243,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "cc1637cff9b1c664c3046e4c47ad4b3ede6e56dd6b8c81e31582336b43ea65cf",
+          "source_ids": [
+            "s4"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 7,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 60.353,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "c6a2d6a036c627671f06c66c51d5b62ab34b880b37dfb4d04bb3f3e69d646682",
+          "source_ids": [
+            "s6"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 8,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 38.891,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "17aad6d429a284fe3330e8514327045c1ac043c6e39c24786e1bb61235dc9721",
+          "source_ids": [
+            "s7"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 9,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 70.978,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "1212287cf31e6c682cb63dfa29635a7fb3621a66dd22f0236baccbbb59f0c931",
+          "source_ids": [
+            "s9"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
+        },
+        {
+          "call": 10,
+          "layer": "observation_state",
+          "attempt": 1,
+          "seconds": 74.415,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "cbc695b9972907530c7d6d441a8f2e2639f355f4dea2d845521f7f43f0601b9e",
+          "source_ids": [
+            "s10"
+          ],
+          "schema": "event-v2",
+          "token_budget": 450
+        },
+        {
+          "call": 11,
+          "layer": "agent_action",
+          "attempt": 1,
+          "seconds": 61.289,
+          "status": "accepted",
+          "error_type": null,
+          "prompt_sha256": "2c75175bc05cb3fac48f6e855da797a2c616cfb8d9fec72dd66a4a09022cff97",
+          "source_ids": [
+            "s12"
+          ],
+          "schema": "event-v2",
+          "token_budget": 800
         }
       ],
       "interrupted_prior_attempts": [
@@ -877,37 +1196,80 @@
             "s3"
           ],
           "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s4"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s6"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s7"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s9"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "observation_state",
+          "source_ids": [
+            "s10"
+          ],
+          "status": "accepted"
+        },
+        {
+          "layer": "agent_action",
+          "source_ids": [
+            "s12"
+          ],
+          "status": "accepted"
         }
       ],
-      "items": 6,
+      "items": 14,
       "user_interpretations": 2,
       "thought_interpretations": 0,
       "coordinate_counts": {
-        "candidate": 6
+        "candidate": 14
       },
       "graph_counts": {
-        "nodes": 22,
-        "edges": 30,
+        "nodes": 52,
+        "edges": 68,
         "node_kinds": {
-          "location": 7,
-          "group": 5,
-          "claim": 6,
-          "source_step": 4
+          "location": 17,
+          "group": 11,
+          "claim": 14,
+          "source_step": 10
         },
         "edge_kinds": {
-          "contains_claim": 6,
-          "describes_coordinate": 6,
-          "source_evidence": 6,
-          "reads_candidate": 4,
-          "writes_candidate": 5,
-          "next_referenced_step": 3
+          "contains_claim": 14,
+          "describes_coordinate": 14,
+          "source_evidence": 14,
+          "reads_candidate": 7,
+          "writes_candidate": 7,
+          "next_referenced_step": 9,
+          "next_action": 3
         }
       },
-      "comparisons": 2,
+      "comparisons": 8,
       "comparable_slots": 0,
-      "total_slots": 12,
+      "total_slots": 48,
       "coverage": 0.0,
-      "zero_coverage_comparisons": 2
+      "zero_coverage_comparisons": 8
     }
   ],
   "qualification": "Purposive small train expansion, not test-set performance. The existing pilot is included only for viewing, not aggregate statistics."

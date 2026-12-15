@@ -131,3 +131,9 @@ Rebuild: python3 build_explorer.py graph-pilot.json udc-explorer.html.
 The batch viewer contains the prior pilot and three additional real train examples;
 each case status is explicit. Download HTML and open locally. Accepted model calls
 are not evidence of semantic correctness; failure/unknown coverage is retained.
+
+**Stage 06 final results:** [Scientific results report](STAGE06_RESULTS.md).
+All 33 planned branch calls have terminal outcomes: 31 accepted, two rejected
+(ranked THOUGHT timeouts), one complete new case and two partial cases.
+All 12 ACTION steps in the three new cases were extracted. The final ACTION
+in each case is only a proposal. See summary for actual coverage and counts.
