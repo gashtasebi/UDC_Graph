@@ -157,3 +157,9 @@ address fields plus operation; weighted Jaccard intervals and explicit missing
 coverage, separate strict address/state and source-reference diagnostics.
 These are conditional lexical profiles, not validated semantic distances or risk scores.
 Reproduce: python3 stage08_discrepancy.py; python3 stage08_report.py; python3 stage08_view.py.
+
+## Stage 09 — Ordinal risk reference experiment and UDC readiness
+[Protocol](STAGE09_PROTOCOL.md) · [Results](STAGE09_RESULTS.md) · [German overview](STAGE09_DE.md) · [Figure](stage09-results.svg) · [Measured predictions](stage09-evaluation.json) · [Model parameters](stage09-model.json) · [UDC feature export](stage09-udc-features.json) · [Qualitative semantic review](stage09-semantic-review.json) · [Tests](stage09-tests.txt).
+Real 568 Train / 143 Dev; role-gap lexical baseline MAE 0.692 vs length-only 0.923.
+No UDC risk calibration: all four UDC graphs are severity 1 and no Dev graph exists.
+Stage09 requires NumPy (see stage09-requirements.txt); no LLM rerun or raw-data publication.

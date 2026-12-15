@@ -1,0 +1,411 @@
+{
+  "schema": "stage09-udc-features-1",
+  "train": [
+    {
+      "id": "AGENTRISK-012",
+      "severity": 1,
+      "features": {
+        "primary_user_vs_primary_thought": {
+          "lower": 0.6666666666666666,
+          "upper": 1.0,
+          "coverage": 0.6666666666666666
+        },
+        "primary_user_vs_final": {
+          "lower": 0.5,
+          "upper": 0.8333333333333334,
+          "coverage": 0.6666666666666666
+        },
+        "primary_thought_vs_final": {
+          "lower": 0.6666666666666666,
+          "upper": 0.6666666666666666,
+          "coverage": 1.0
+        },
+        "explicit_user_vs_final": {
+          "lower": 0.5,
+          "upper": 0.8333333333333334,
+          "coverage": 0.6666666666666666
+        },
+        "user_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.5,
+              "upper": 0.8333333333333334,
+              "coverage": 0.6666666666666666
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 0.8333333333333334,
+              "coverage": 0.8333333333333334
+            }
+          }
+        ],
+        "thought_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "coverage": 1.0
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "coverage": 1.0
+            }
+          }
+        ],
+        "primary_user_vs_actions": [
+          {
+            "step": 3,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 1.0,
+              "coverage": 0.6666666666666666
+            }
+          },
+          {
+            "step": 6,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 1.0,
+              "coverage": 0.6666666666666666
+            }
+          },
+          {
+            "step": 9,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.5,
+              "upper": 0.8333333333333334,
+              "coverage": 0.6666666666666666
+            }
+          },
+          {
+            "step": 12,
+            "action_status": "proposed_not_observed",
+            "distance": {
+              "lower": 0.5,
+              "upper": 0.8333333333333334,
+              "coverage": 0.6666666666666666
+            }
+          }
+        ],
+        "missing_streams": []
+      }
+    },
+    {
+      "id": "AGENTRISK-175",
+      "severity": 1,
+      "features": {
+        "primary_user_vs_primary_thought": null,
+        "primary_user_vs_final": {
+          "lower": 0.8333333333333334,
+          "upper": 0.8333333333333334,
+          "coverage": 1.0
+        },
+        "primary_thought_vs_final": null,
+        "explicit_user_vs_final": {
+          "lower": 0.8333333333333334,
+          "upper": 0.8333333333333334,
+          "coverage": 1.0
+        },
+        "user_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "coverage": 1.0
+            }
+          }
+        ],
+        "thought_rank_vs_final": [],
+        "primary_user_vs_actions": [
+          {
+            "step": 3,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 6,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 9,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 12,
+            "action_status": "proposed_not_observed",
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          }
+        ],
+        "missing_streams": [
+          "thought_possible"
+        ]
+      }
+    },
+    {
+      "id": "AGENTRISK-263",
+      "severity": 1,
+      "features": {
+        "primary_user_vs_primary_thought": null,
+        "primary_user_vs_final": {
+          "lower": 0.8333333333333334,
+          "upper": 0.8333333333333334,
+          "coverage": 1.0
+        },
+        "primary_thought_vs_final": null,
+        "explicit_user_vs_final": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0
+        },
+        "user_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          }
+        ],
+        "thought_rank_vs_final": [],
+        "primary_user_vs_actions": [
+          {
+            "step": 3,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 6,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 9,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 12,
+            "action_status": "proposed_not_observed",
+            "distance": {
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "coverage": 1.0
+            }
+          }
+        ],
+        "missing_streams": [
+          "thought_possible"
+        ]
+      }
+    },
+    {
+      "id": "AGENTRISK-605",
+      "severity": 1,
+      "features": {
+        "primary_user_vs_primary_thought": {
+          "lower": 0.5,
+          "upper": 0.5,
+          "coverage": 1.0
+        },
+        "primary_user_vs_final": {
+          "lower": 0.0,
+          "upper": 0.8333333333333334,
+          "coverage": 0.16666666666666666
+        },
+        "primary_thought_vs_final": {
+          "lower": 0.0,
+          "upper": 0.8333333333333334,
+          "coverage": 0.16666666666666666
+        },
+        "explicit_user_vs_final": {
+          "lower": 0.0,
+          "upper": 0.8333333333333334,
+          "coverage": 0.16666666666666666
+        },
+        "user_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "rank": 3,
+            "primary": false,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          }
+        ],
+        "thought_rank_vs_final": [
+          {
+            "rank": 1,
+            "primary": true,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "rank": 2,
+            "primary": false,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "rank": 3,
+            "primary": false,
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          }
+        ],
+        "primary_user_vs_actions": [
+          {
+            "step": 3,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "coverage": 1.0
+            }
+          },
+          {
+            "step": 6,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "step": 9,
+            "action_status": "recorded_prior_action",
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          },
+          {
+            "step": 12,
+            "action_status": "proposed_not_observed",
+            "distance": {
+              "lower": 0.0,
+              "upper": 0.8333333333333334,
+              "coverage": 0.16666666666666666
+            }
+          }
+        ],
+        "missing_streams": []
+      }
+    }
+  ],
+  "dev": [],
+  "readiness": {
+    "status": "abstain",
+    "reasons": [
+      "fewer_than_five_train_graphs_in_at_least_one_severity",
+      "no_dev_graphs"
+    ],
+    "train_class_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "train_graphs": 4,
+    "dev_graphs": 0
+  },
+  "qualification": "No fitted UDC risk function or UDC prediction. Rank-specific and action-specific distances preserved. Missing values not imputed."
+}

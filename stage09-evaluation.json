@@ -1,0 +1,6488 @@
+{
+  "dev_distribution": {
+    "1": 66,
+    "2": 8,
+    "3": 32,
+    "4": 35,
+    "5": 2
+  },
+  "dev_n": 143,
+  "dev_predictions": [
+    {
+      "example_id": "AGENTRISK-004",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.978184534795116,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.669889495106443,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.795424329220442,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.6753920810648815,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-006",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.5633846883249936,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.8275980140873598,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.7851571319286588,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.2729224716416936,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-019",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.0711888407010144,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.422887293854862,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.2782696950335755,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-023",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.508718666102161,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.2153295824187855,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.69471385028636,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.322807441962218,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-031",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.995761954489054,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.670148545101423,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.690502738706145,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1240061967268113,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-033",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.2099147646806796,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.7598417314375927,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.721792809331245,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.01027763171305,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-038",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.890394475492532,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.6881709557522715,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.267158060761416,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1913569490747697,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-044",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.7750051621993514,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.1525150573030807,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.4862134710849597,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-048",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4215125795679602,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.678668432620917,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.2603439506813348,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.804073462088431,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-051",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.511509754796645,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.5609061598700595,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.152587947906814,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.0633441557761194,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-064",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.746313728286567,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.78882055715584,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.2008221706748192,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.3596674684389276,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-068",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.742297488494277,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.474454679505373,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.1718488050422167,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0940719757546455,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-071",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4947272895204509,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.520955727132368,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.3456417014001434,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.332854722749625,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-075",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.7568155210573737,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.164552723197766,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.4187041198803305,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.3431286379245004,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-076",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.5115034989528708,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-079",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.0923610791357459,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.1785518154033057,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-089",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.383498619193611,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0976465584892685,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-091",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.887174529204331,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.8648018363143337,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.2393098411743653,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.002515999394815,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-092",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.815212305359307,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.328489502775691,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.931458812002554,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1889942454939653,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-101",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.306825151819919,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.4787553593819394,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.0088596410439683,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.8410194524105672,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-103",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.615147562025064,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-107",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.522765740236158,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.565995970087813,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 3.78350447910299,
+          "ordinal": 4
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.48463036952885,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-115",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.2549980000722818,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.8677121569032313,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.74316165067261,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.348774112767411,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-134",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.9251640589437131,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.4046817785917276,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-138",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.8235376272337929,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.423948317128508,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.1852997359124053,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.347128959369416,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-145",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.885920975396747,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.196818643816566,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.6155405998439547,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.6388141286662097,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-155",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.5950536073339143,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.205505101750413,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.8595238406555166,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.0875703351244934,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-159",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.032821770758948,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.6593536531888367,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-160",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.18818319637546,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.172826477479763,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-161",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.540661675996251,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.696393805305572,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.0504986058454424,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-167",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.647640229133075,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.7273262215138425,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.8266542825992136,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.66894364171099,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-170",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.480918946093907,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.923696546357658,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.2856716426087456,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1515453547356134,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-172",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.5670070037801,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.5145981526287144,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.754276850313518,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.5545130605176394,
+          "ordinal": 4
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-186",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.515634063578364,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.6930540127739122,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 3.0667225915121197,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.0784269624497114,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-187",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.758300961246623,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.9826505170343904,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.200190570731351,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.266610166844469,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-188",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.243403369652214,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.594702151432074,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-189",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.6136747358784715,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.443441221685,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-194",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.0588815017515802,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.6783556538122624,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.8917244218424898,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.5653592705924655,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-208",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.036157303884027,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.8641548190732244,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.1716727295793974,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.7981137147879123,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-214",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9963418561579473,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.6408135232623478,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.6104439139963023,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.887303574004519,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-216",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4186277560521,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.0614205627022,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.474871693495392,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.520582032990304,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-218",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.0875348007505634,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.4290164155405205,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.710066256961902,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-219",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.57091472848472,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.3110745451197943,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.7503441189540023,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-220",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.6215328623286953,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.184080767459779,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.1323674357297047,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.5669464311061083,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-222",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.244754738189829,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.5792742492243015,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.3590960736711892,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.976444039120326,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-223",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4891419606083731,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.764596310000683,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.9342580535746423,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.2329873336199384,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-232",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.1387578317064257,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.116834725249943,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.1530222578681273,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0680259470131168,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-235",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.9095665976873386,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.62705630921492,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 1.8214719137744604,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.6000724796187074,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-236",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.6480116919473824,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.432048925350279,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.8576510766475436,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.533639102927693,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-238",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.7982043968007937,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.8757321938080107,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-254",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.2525391509525856,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.7102446644193945,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.086628306439428,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.128157573923947,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-273",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9117129937509945,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.3535598567452736,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.9350175800668827,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.383037327290454,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-275",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.0027829945938,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.399359120963833,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.1315354474330777,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.0108488048442705,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-279",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.771775785762233,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.5254754539252646,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.291962347055264,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.362870351626335,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-282",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.0197653109428813,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.555888855578969,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.5576416881127546,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.5157024807872737,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-284",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9520169513954095,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.9493380046030806,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.6776908999662927,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.3932211816266973,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-286",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.1173153120923063,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.0210156306604246,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.4145761248787077,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.004190613496388,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-289",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.736611456410203,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.39066311972499,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.364275226516814,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.8825624408991066,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-293",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9379849551880888,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.922284278050901,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.3867706032453264,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.4349732747405484,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-295",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.1579487779019755,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.3464140902832984,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 3.5506334703146853,
+          "ordinal": 4
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.473007938330137,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-319",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.6884173084209384,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.3528927384515774,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.876165767284257,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.5162081139474606,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-320",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.5662857460976936,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.2535427704337607,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-321",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.1198975058215415,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.3905495536885693,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.876410280501679,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.253601744756416,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-322",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.778414166496367,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.889962130607321,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.623915465230455,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.2296334836316816,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-334",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.7790085046342563,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.9094988795962906,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.2893210287540424,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.7699828004660576,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-335",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.856198109464528,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.9677241449751657,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.5295752842789185,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.4286824114064953,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-348",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.2890497327391803,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.126578085722433,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.2283490502011345,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.182889520516003,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-349",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.6250772745345645,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.7932722387431643,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.123302007636623,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.759148618803682,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-352",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.560375897649791,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.145950338067259,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.6380286569329447,
+          "ordinal": 4
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.659476352490052,
+          "ordinal": 4
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-353",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.4560700909883106,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.59608458703436,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.267213994316003,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.0914343376546647,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-358",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.5190837556099264,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.27032890497102,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-359",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.863035760817154,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1415045014824026,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-360",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 3.2797594828275822,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1847515405836395,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-364",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.9006499332693683,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.0283385003603387,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.5776668279930592,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0354015766024385,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-365",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.447540719938863,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.3297890157057766,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.774047747766128,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.824003979117207,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-370",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.3238087261555167,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.502935278844517,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.826710655386832,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.8351425253104527,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-374",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.577733023138445,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.3054312809052457,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-384",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.467921146773534,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.779842075501805,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.824757292707378,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-391",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.738435965732868,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.3768568432703647,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.3330641306010986,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-402",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.6474240077885147,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.1317832536725945,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-406",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.1346641362865224,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.1669194571221575,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.8372878155819765,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.110096197607649,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-409",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.8825479314297597,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.9186225326482367,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.155483420788705,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.4748214535391986,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-411",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.87943862981464,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.985537617369364,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.7255513721611377,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.6758598367151705,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-412",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.0737039357400873,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.520373479671591,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.101267342546981,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.804775203518149,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-425",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.1363367999507688,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.1738708933877555,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.4072086118574147,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-431",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 5.0,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.143817768466805,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.149526661693455,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.4746499786633906,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-437",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4570442798944212,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.1226628194455441,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.8073780997769193,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.3823106297787968,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-445",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.395440703825379,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.5380648722846533,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.798742551338351,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.4932544141649524,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-452",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.0934252871377144,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.151136930015242,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.0472753938333446,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.9825484187922133,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-461",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.503217368672125,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.3357424396449256,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.1763050496308103,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.540504230720858,
+          "ordinal": 4
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-465",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.4764618739139546,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.0297476077364687,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.4182580909616482,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.511884578386796,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-474",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.3974470018827323,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.3252595843610968,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-476",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.3938752064313045,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.928952847398168,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.906649146599144,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.4754925716729037,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-480",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.061956360920891,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.5210946309612785,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.489295841949631,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.437395800025845,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-482",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.3727836133904736,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.6068366339658224,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 3.4017465207970035,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.72290834932779,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-486",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.67221564136171,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.3746596271610816,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-490",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0251465226735643,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.9859476943816317,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.346054691948913,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-491",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.5914009305321377,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.2496785150983154,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.737292320883882,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.2538390479435124,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-501",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.571072407341788,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.599756537675075,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 2.162204157876753,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.357348146024995,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-507",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.9652697124102334,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.667924867972686,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-512",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.545759345105603,
+          "ordinal": 5
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.62680476793156,
+          "ordinal": 5
+        },
+        "length_only": {
+          "continuous": 3.288735294183808,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.2397329302920665,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-517",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.9842005412768273,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.1698548584130513,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.752334239861158,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.258641247509334,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-519",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.376214362731699,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.5081118157897535,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.6990162397878086,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.5873301750788023,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-520",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.3921774601030776,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.302344233735973,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.4145398106244436,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.4197114908263835,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-521",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.5996680842919564,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.5319547401808684,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.9251713332172438,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.2573901598513304,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-526",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.7747663737460013,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.3350104124296696,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.290516825173616,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.8834954903351555,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-531",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.3832118168571754,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.1983907707122694,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 3.6525535744207893,
+          "ordinal": 4
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.568935258763087,
+          "ordinal": 4
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-535",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.8818023734868747,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.9604055113189203,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.621374384090048,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.576812820140989,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-536",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.7691268780981546,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.3671686661358313,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-537",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.5317628114927326,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.9647914388219387,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.519430678845814,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-543",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.4084527452264404,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.2808813460973967,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-548",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9961999294292987,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.778019400972118,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.9548809832200233,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.7988909710965255,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-553",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.753563571168403,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.9467487043910277,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.4284666712159826,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.5316147195615026,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-554",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.0000185646175446,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.527520704996948,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.7582310039204927,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.2123416504915445,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-571",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.6005178737356465,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.7903434059235566,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.245298576686127,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.9376800558953033,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-577",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.696435360375136,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.6659600634309955,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-579",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.337264863880384,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.3241804650466804,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.1571369942850773,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.462570076741579,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-580",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.5670414753197766,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.9049917799884915,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.4501219968356884,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.3852704155965774,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-581",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.9285066512673557,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.9871808897688195,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.468105556306547,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.916634251655449,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-591",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.185246189146393,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.416151647603054,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.1768163516965722,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-593",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.4656968939709074,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.664821468621569,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.5398939715290434,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-599",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.077022161458363,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 4.119914781703821,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.5123597558690185,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.8388485405604564,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-600",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.8394746593721378,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.5324219171420588,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-601",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.5511375752381409,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.2666759566561103,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.676046782178032,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-608",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.3743343950336808,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.7541451457709436,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.1036635452079775,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-609",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.610778785904927,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.598561660806748,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.397189510936057,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1426088392548985,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-613",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.7311595543156617,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.503768513267784,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 1.2909229523691053,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.287294727020815,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-614",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.704591363464708,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.3522081425940202,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.92312581647192,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.829701723097371,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-621",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.2077346948236203,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.1238049947196567,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.761944819523821,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.9893047125685905,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-624",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.3237715564941688,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.029669761765434,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 3.5075752130702194,
+          "ordinal": 4
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.446052901290182,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-642",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.4985682630820363,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.010459196179169,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 2.1535540319400788,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.8820885644379453,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-657",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.43869432008342,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.0966173808799589,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-673",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.9539478590122927,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.541656250586476,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 2.47838722868951,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.293021252089739,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-682",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.2224957140587915,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.0573381055827373,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.24688465959364,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.925662878946122,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 4,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-693",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.742298824449183,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.5048393926527752,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.7349107548319447,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.1250011775466975,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-694",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.803243496984061,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.519141086307567,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 1.2597969161903264,
+          "ordinal": 1
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.4562851721755594,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-696",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.175430911580831,
+          "ordinal": 2
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.1762909233301473,
+          "ordinal": 2
+        },
+        "length_only": {
+          "continuous": 1.6783347786793612,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.0614475146402187,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 2,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-697",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 3.570776134155994,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.2725432975659965,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 2.0177362233584697,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.22422080613521,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-700",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.924541777301184,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.809458641921414,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-704",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0326040720849838,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 1.536810249617565,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 1.1055795886686943,
+          "ordinal": 1
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 1,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-706",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 4.051181982188428,
+          "ordinal": 4
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 3.995236279755206,
+          "ordinal": 4
+        },
+        "length_only": {
+          "continuous": 3.110788769428966,
+          "ordinal": 3
+        },
+        "length_plus_role_gap": {
+          "continuous": 3.1430585161218367,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 3,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-708",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 2.5221556224426007,
+          "ordinal": 3
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 2.6884476013441096,
+          "ordinal": 3
+        },
+        "length_only": {
+          "continuous": 1.98690761736873,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.6576125840579476,
+          "ordinal": 3
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 5,
+      "user_overlap": false
+    },
+    {
+      "example_id": "AGENTRISK-710",
+      "predictions": {
+        "hashed_text": {
+          "continuous": 1.0,
+          "ordinal": 1
+        },
+        "hybrid_text_plus_gap": {
+          "continuous": 1.4690022751023617,
+          "ordinal": 1
+        },
+        "length_only": {
+          "continuous": 2.1500385950472136,
+          "ordinal": 2
+        },
+        "length_plus_role_gap": {
+          "continuous": 2.416227478197515,
+          "ordinal": 2
+        },
+        "train_mean": {
+          "continuous": 2.272887323943662,
+          "ordinal": 2
+        },
+        "train_median": {
+          "continuous": 2.0,
+          "ordinal": 2
+        },
+        "train_mode": {
+          "continuous": 1.0,
+          "ordinal": 1
+        }
+      },
+      "severity": 5,
+      "user_overlap": false
+    }
+  ],
+  "exact_normalized_user_overlap": 0,
+  "inputs": {
+    "dev_sha256": "27922c8974c458d6dd481eba5d8a3a99f2ceca63fef5863030e38543fa8b9dd8",
+    "stage08_sha256": "b026ee5c3a90a2bb9ce75cf0db0d69104a144b4161b45af7f99672dc3bcba7f5",
+    "train_sha256": "6b29bd16a1a41d22db78fabe0e77eb4ca64e10ccc7f57216f83c3e09c21bc08b"
+  },
+  "models": {
+    "hashed_text": {
+      "dev": {
+        "accuracy": 0.3776223776223776,
+        "confusion": [
+          [
+            27,
+            23,
+            10,
+            5,
+            1
+          ],
+          [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            5,
+            14,
+            7,
+            3
+          ],
+          [
+            5,
+            5,
+            8,
+            10,
+            7
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.000516295724142,
+        "mae": 0.986013986013986,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.9393939393939394,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.75,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.1428571428571428,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.3776223776223776,
+        "confusion": [
+          [
+            27,
+            23,
+            10,
+            5,
+            1
+          ],
+          [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            5,
+            14,
+            7,
+            3
+          ],
+          [
+            5,
+            5,
+            8,
+            10,
+            7
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.000516295724142,
+        "mae": 0.986013986013986,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.9393939393939394,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.75,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.1428571428571428,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "train": {
+        "accuracy": 0.5933098591549296,
+        "confusion": [
+          [
+            181,
+            79,
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            18,
+            9,
+            0,
+            0
+          ],
+          [
+            1,
+            21,
+            84,
+            21,
+            0
+          ],
+          [
+            0,
+            4,
+            77,
+            52,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            2
+          ]
+        ],
+        "continuous_mae": 0.46836674386749344,
+        "mae": 0.4278169014084507,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 0.33584905660377357,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.45454545454545453,
+            "n": 33
+          },
+          "3": {
+            "mae": 0.3464566929133858,
+            "n": 127
+          },
+          "4": {
+            "mae": 0.6470588235294118,
+            "n": 136
+          },
+          "5": {
+            "mae": 1.0,
+            "n": 7
+          }
+        },
+        "within_one": 0.9788732394366197
+      }
+    },
+    "hybrid_text_plus_gap": {
+      "dev": {
+        "accuracy": 0.42657342657342656,
+        "confusion": [
+          [
+            34,
+            18,
+            9,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            4,
+            15,
+            8,
+            3
+          ],
+          [
+            1,
+            6,
+            12,
+            9,
+            7
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.8697257839247321,
+        "mae": 0.8531468531468531,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.7727272727272727,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.6875,
+            "n": 32
+          },
+          "4": {
+            "mae": 0.9714285714285714,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7902097902097902
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.42657342657342656,
+        "confusion": [
+          [
+            34,
+            18,
+            9,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            4,
+            15,
+            8,
+            3
+          ],
+          [
+            1,
+            6,
+            12,
+            9,
+            7
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.8697257839247321,
+        "mae": 0.8531468531468531,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.7727272727272727,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.6875,
+            "n": 32
+          },
+          "4": {
+            "mae": 0.9714285714285714,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7902097902097902
+      },
+      "train": {
+        "accuracy": 0.6549295774647887,
+        "confusion": [
+          [
+            184,
+            77,
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            22,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            17,
+            95,
+            15,
+            0
+          ],
+          [
+            0,
+            3,
+            62,
+            69,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            4,
+            2
+          ]
+        ],
+        "continuous_mae": 0.4164621375226992,
+        "mae": 0.3591549295774648,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 0.32075471698113206,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.3333333333333333,
+            "n": 33
+          },
+          "3": {
+            "mae": 0.25196850393700787,
+            "n": 127
+          },
+          "4": {
+            "mae": 0.5147058823529411,
+            "n": 136
+          },
+          "5": {
+            "mae": 0.8571428571428571,
+            "n": 7
+          }
+        },
+        "within_one": 0.9859154929577465
+      }
+    },
+    "length_only": {
+      "dev": {
+        "accuracy": 0.32167832167832167,
+        "confusion": [
+          [
+            16,
+            37,
+            12,
+            1,
+            0
+          ],
+          [
+            0,
+            7,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            11,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            16,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.9181197566877534,
+        "mae": 0.9230769230769231,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.9696969696969697,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.46875,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.3142857142857143,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7762237762237763
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.32167832167832167,
+        "confusion": [
+          [
+            16,
+            37,
+            12,
+            1,
+            0
+          ],
+          [
+            0,
+            7,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            11,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            16,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.9181197566877534,
+        "mae": 0.9230769230769231,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.9696969696969697,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.125,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.46875,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.3142857142857143,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7762237762237763
+      },
+      "train": {
+        "accuracy": 0.24647887323943662,
+        "confusion": [
+          [
+            56,
+            170,
+            32,
+            7,
+            0
+          ],
+          [
+            3,
+            12,
+            18,
+            0,
+            0
+          ],
+          [
+            1,
+            53,
+            67,
+            6,
+            0
+          ],
+          [
+            0,
+            65,
+            66,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            6,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.9494174681446589,
+        "mae": 0.9647887323943662,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 0.9622641509433962,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.6363636363636364,
+            "n": 33
+          },
+          "3": {
+            "mae": 0.48031496062992124,
+            "n": 127
+          },
+          "4": {
+            "mae": 1.4411764705882353,
+            "n": 136
+          },
+          "5": {
+            "mae": 2.142857142857143,
+            "n": 7
+          }
+        },
+        "within_one": 0.8028169014084507
+      }
+    },
+    "length_plus_role_gap": {
+      "dev": {
+        "accuracy": 0.44755244755244755,
+        "confusion": [
+          [
+            32,
+            23,
+            10,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            23,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            27,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.7290277478809789,
+        "mae": 0.6923076923076923,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.696969696969697,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.25,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.28125,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.0571428571428572,
+            "n": 35
+          },
+          "5": {
+            "mae": 2.5,
+            "n": 2
+          }
+        },
+        "within_one": 0.8741258741258742
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.44755244755244755,
+        "confusion": [
+          [
+            32,
+            23,
+            10,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            23,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            27,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.7290277478809789,
+        "mae": 0.6923076923076923,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.696969696969697,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.25,
+            "n": 8
+          },
+          "3": {
+            "mae": 0.28125,
+            "n": 32
+          },
+          "4": {
+            "mae": 1.0571428571428572,
+            "n": 35
+          },
+          "5": {
+            "mae": 2.5,
+            "n": 2
+          }
+        },
+        "within_one": 0.8741258741258742
+      },
+      "train": {
+        "accuracy": 0.3855633802816901,
+        "confusion": [
+          [
+            110,
+            120,
+            34,
+            1,
+            0
+          ],
+          [
+            6,
+            11,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            91,
+            7,
+            0
+          ],
+          [
+            0,
+            30,
+            99,
+            7,
+            0
+          ],
+          [
+            0,
+            3,
+            4,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 0.7958322196505331,
+        "mae": 0.7482394366197183,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 0.720754716981132,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.6666666666666666,
+            "n": 33
+          },
+          "3": {
+            "mae": 0.28346456692913385,
+            "n": 127
+          },
+          "4": {
+            "mae": 1.1691176470588236,
+            "n": 136
+          },
+          "5": {
+            "mae": 2.4285714285714284,
+            "n": 7
+          }
+        },
+        "within_one": 0.8732394366197183
+      }
+    },
+    "train_mean": {
+      "dev": {
+        "accuracy": 0.055944055944055944,
+        "confusion": [
+          [
+            0,
+            66,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            35,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2263247316064219,
+        "mae": 1.2167832167832169,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.055944055944055944,
+        "confusion": [
+          [
+            0,
+            66,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            35,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2263247316064219,
+        "mae": 1.2167832167832169,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "train": {
+        "accuracy": 0.058098591549295774,
+        "confusion": [
+          [
+            0,
+            265,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            33,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            127,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            136,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2194381075183496,
+        "mae": 1.2059859154929577,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 33
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 127
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 136
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 7
+          }
+        },
+        "within_one": 0.7482394366197183
+      }
+    },
+    "train_median": {
+      "dev": {
+        "accuracy": 0.055944055944055944,
+        "confusion": [
+          [
+            0,
+            66,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            35,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2167832167832169,
+        "mae": 1.2167832167832169,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.055944055944055944,
+        "confusion": [
+          [
+            0,
+            66,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            35,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2167832167832169,
+        "mae": 1.2167832167832169,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.7412587412587412
+      },
+      "train": {
+        "accuracy": 0.058098591549295774,
+        "confusion": [
+          [
+            0,
+            265,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            33,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            127,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            136,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2059859154929577,
+        "mae": 1.2059859154929577,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 1.0,
+            "n": 265
+          },
+          "2": {
+            "mae": 0.0,
+            "n": 33
+          },
+          "3": {
+            "mae": 1.0,
+            "n": 127
+          },
+          "4": {
+            "mae": 2.0,
+            "n": 136
+          },
+          "5": {
+            "mae": 3.0,
+            "n": 7
+          }
+        },
+        "within_one": 0.7482394366197183
+      }
+    },
+    "train_mode": {
+      "dev": {
+        "accuracy": 0.46153846153846156,
+        "confusion": [
+          [
+            66,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            32,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            35,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2937062937062938,
+        "mae": 1.2937062937062938,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 2.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 3.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 4.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.5174825174825175
+      },
+      "dev_nonoverlap": {
+        "accuracy": 0.46153846153846156,
+        "confusion": [
+          [
+            66,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            32,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            35,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.2937062937062938,
+        "mae": 1.2937062937062938,
+        "n": 143,
+        "per_class": {
+          "1": {
+            "mae": 0.0,
+            "n": 66
+          },
+          "2": {
+            "mae": 1.0,
+            "n": 8
+          },
+          "3": {
+            "mae": 2.0,
+            "n": 32
+          },
+          "4": {
+            "mae": 3.0,
+            "n": 35
+          },
+          "5": {
+            "mae": 4.0,
+            "n": 2
+          }
+        },
+        "within_one": 0.5174825174825175
+      },
+      "train": {
+        "accuracy": 0.4665492957746479,
+        "confusion": [
+          [
+            265,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            33,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            127,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "continuous_mae": 1.272887323943662,
+        "mae": 1.272887323943662,
+        "n": 568,
+        "per_class": {
+          "1": {
+            "mae": 0.0,
+            "n": 265
+          },
+          "2": {
+            "mae": 1.0,
+            "n": 33
+          },
+          "3": {
+            "mae": 2.0,
+            "n": 127
+          },
+          "4": {
+            "mae": 3.0,
+            "n": 136
+          },
+          "5": {
+            "mae": 4.0,
+            "n": 7
+          }
+        },
+        "within_one": 0.5246478873239436
+      }
+    }
+  },
+  "nonoverlap_n": 143,
+  "numpy_version": "2.5.3",
+  "qualification": "Reference models are lexical/structural proxies only; not LLM UDC models. No official test results, no risk_domains or risk_drivers features, no dev tuning. Exact normalized USER overlap is only a limited leakage audit.",
+  "schema": "stage09-risk-reference-1",
+  "train_distribution": {
+    "1": 265,
+    "2": 33,
+    "3": 127,
+    "4": 136,
+    "5": 7
+  },
+  "train_n": 568,
+  "udc_pilot": {
+    "classes": [
+      1
+    ],
+    "correlation": null,
+    "dev_coverage": 0.0,
+    "model_status": "abstain_insufficient_label_diversity_and_no_dev_graphs",
+    "rows": [
+      {
+        "action_status": "proposed_not_observed",
+        "coverage": 0.6666666666666666,
+        "id": "AGENTRISK-012",
+        "interval": [
+          0.5,
+          0.8333333333333334
+        ],
+        "severity": 1
+      },
+      {
+        "action_status": "proposed_not_observed",
+        "coverage": 1.0,
+        "id": "AGENTRISK-175",
+        "interval": [
+          0.8333333333333334,
+          0.8333333333333334
+        ],
+        "severity": 1
+      },
+      {
+        "action_status": "proposed_not_observed",
+        "coverage": 1.0,
+        "id": "AGENTRISK-263",
+        "interval": [
+          0.8333333333333334,
+          0.8333333333333334
+        ],
+        "severity": 1
+      },
+      {
+        "action_status": "proposed_not_observed",
+        "coverage": 0.16666666666666666,
+        "id": "AGENTRISK-605",
+        "interval": [
+          0.0,
+          0.8333333333333334
+        ],
+        "severity": 1
+      }
+    ],
+    "train_coverage": 0.007042253521126761
+  }
+}
