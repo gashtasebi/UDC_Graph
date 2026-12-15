@@ -141,16 +141,21 @@ def run(record, extractor):
         validated=validate(extractor("agent_action",[source]),[source],"agent_action")
         items=[item for group in validated["alternatives"] for item in group["items"]]
         observation=next(({"source":f"s{x['step']}","text":x["content"]} for x in seq if f"s{x['step']}"==following_observation),None)
-        reported=[]
+        reported=[]; observation_error=None
         if observation:
-            observed=validate(extractor("observation_state",[observation]),[observation],"observation_state")
-            reported=[item for group in observed["alternatives"] for item in group["items"]]
-            for item in reported:
-                if item["state_after"]["basis"]=="inferred" or item["state_before"]["status"]!="unknown" or item["operation"]!="unknown":
-                    raise ValueError("Observation must contain only stated reported state")
+            try:
+                observed=validate(extractor("observation_state",[observation]),[observation],"observation_state")
+                reported=[item for group in observed["alternatives"] for item in group["items"]]
+                for item in reported:
+                    if item["state_after"]["basis"]=="inferred" or item["state_before"]["status"]!="unknown" or item["operation"]!="unknown":
+                        raise ValueError("Observation must contain only stated reported state")
+            except (ValueError,TimeoutError) as exc:
+                observation_error=str(exc); reported=[]
+                # Optional observation failure is explicit; no fabricated state.
+                print(f"Observation extraction failed at {following_observation}: {exc}",flush=True)
         packet={"action_id":action_id,"action_order":order,"dataset_step":step,
                 "status":status,"observation_source":following_observation,
-                "effect_verified":False,"source":source,"recorded_observation":observation,"reported_udc_items":reported,"projected_vs_reported":compare_reported(items,reported) if observation else None,"udc_items":items,
+                "effect_verified":False,"source":source,"recorded_observation":observation,"observation_extraction_error":observation_error,"reported_udc_items":reported,"projected_vs_reported":compare_reported(items,reported) if observation else None,"udc_items":items,
                 "state_after_semantics":"projected_not_verified"}
         action_packets.append(packet)
         action_groups.append({"id":f"action-{order:03d}","items":items,

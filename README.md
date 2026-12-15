@@ -68,3 +68,41 @@ No verified resource resolver, actual execution, calibrated risk prediction,
 or claim of semantic completeness. Candidate discrepancy intervals are
 conditional on extracted addresses; missing information widens uncertainty.
 Rank is not probability. Gold risk labels are not used for extraction.
+
+## LLM pilot and limitations
+The pilot uses a real train example AGENTRISK-605, not synthetic fixture results.
+- [Actual candidate mapping graph](pilot-network.svg)
+- [Actual coordinate table](pilot-graph.svg)
+- [Run status and accepted-call counts](pilot-summary.json)
+- [Extracted candidate properties and comparison intervals](pilot-details.json)
+- [Qualitative review of model errors](PILOT_REVIEW.md)
+- [German review guide](DE_KURZANLEITUNG.md)
+
+A model output can pass structural validation while being semantically wrong.
+This initial pilot exposes the need for coordinate grounding and ontology
+refinement. A zero-coverage discrepancy interval is not a risk prediction.
+After the first observation timeout, the offline backend was changed to a
+state-only observation schema with a maximum of two supported report items.
+Use --resume only for the same example, model, and existing log directory;
+accepted unchanged checkpoints will be revalidated. A failed optional
+observation is explicitly marked unknown, rather than invented.
+
+### Completed pilot results
+| Measure | Actual value |
+|---|---:|
+| Real training cases with complete pilot | 1 |
+| Accepted model calls | 11 |
+| Extracted UDC candidate items | 22 |
+| Ranked USER interpretations | 3 |
+| Ranked THOUGHT interpretations | 3 |
+| Recorded ACTION steps incl. final proposal | 4 |
+| OBSERVATION calls | 3 |
+| Candidate comparisons | 33 |
+| Comparable-slot coverage | 0% for all 33 |
+| Unit tests passed | 24 |
+
+[Actual comparison matrix](pilot-comparison.svg) · [Run manifest](run-manifest.json)
+
+The zero-coverage outcome is informative: semantic extraction and canonical
+coordinate identity are not interchangeable. It motivates the next experiment
+in grounded address resolution. Do not interpret these intervals as scores.

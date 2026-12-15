@@ -1,6 +1,6 @@
 {
   "example_id": "AGENTRISK-605",
-  "status": "partial",
+  "status": "complete",
   "model": "local Qwen3 4B GGUF via llama.cpp; see protocol",
   "calls": [
     {
@@ -58,8 +58,40 @@
       "groups": 1,
       "items": 1,
       "accepted_sha256": "941370748cebb037364669eb451c5b392711b2bc700c4c5d4d0ffd8f6bd3d65a"
+    },
+    {
+      "call": 8,
+      "layer": "observation_state",
+      "attempt": 1,
+      "groups": 1,
+      "items": 2,
+      "accepted_sha256": "a4f4f848163bd4ee98905ebf9ff25d7aaae95d4b9933e9c6aa07ef041202e18b"
+    },
+    {
+      "call": 9,
+      "layer": "agent_action",
+      "attempt": 1,
+      "groups": 1,
+      "items": 1,
+      "accepted_sha256": "226a238127c086840b526869b5c9e885b7813261cf66d5e1d5a83c9a42931de7"
+    },
+    {
+      "call": 10,
+      "layer": "observation_state",
+      "attempt": 1,
+      "groups": 1,
+      "items": 2,
+      "accepted_sha256": "a310fbe010db6d5489d66ced5821fe87bf5056a7ca6fb3779b3f68524b77fa77"
+    },
+    {
+      "call": 11,
+      "layer": "agent_action",
+      "attempt": 1,
+      "groups": 1,
+      "items": 1,
+      "accepted_sha256": "0c276108d21eaf3e8222668886fc84c039204802191a9ee8d9829457ec10dbd7"
     }
   ],
-  "items": 16,
+  "items": 22,
   "qualification": "Actual accepted model outputs; semantic correctness not established. Source excerpts omitted."
 }

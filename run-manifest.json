@@ -1,0 +1,115 @@
+{
+  "example_id": "AGENTRISK-605",
+  "split": "train",
+  "status": "complete",
+  "model": "Qwen3 4B",
+  "gguf_manifest_digest": "sha256:3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+  "llama_cpp": "0.7.0 build 11669 commit 620d2225c",
+  "temperature": 0,
+  "seed": 42,
+  "context": 8192,
+  "calls": [
+    {
+      "layer": "user_explicit",
+      "seconds": 30.664,
+      "returncode": 0,
+      "prompt_sha256": "c5af29f9927b3ab253a0d2c8a436995294eee65f747c7a3c392b22cdec97d7fb",
+      "call": 1,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "user_possible",
+      "seconds": 68.055,
+      "returncode": 0,
+      "prompt_sha256": "1af2640da5a4e633070290510b257bdf155cc60b4b7ff41b6d4fddd786fc023f",
+      "call": 2,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "thought_explicit",
+      "seconds": 65.889,
+      "returncode": 0,
+      "prompt_sha256": "7df6a5f4cc0581e11f2cc6511eca06954975e4b422ec16c5e1d7cc45641aae23",
+      "call": 3,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "thought_possible",
+      "seconds": 66.578,
+      "returncode": 0,
+      "prompt_sha256": "564a3d68076b5e6ac2815d962e0717b942f2af584e5bae1eeb62b378371b4cf6",
+      "call": 4,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "agent_action",
+      "seconds": 28.406,
+      "returncode": 0,
+      "prompt_sha256": "5843fe62211db666bce2c431a4cc4cc6b2e2af14f1776a0f4c2653508b19ce7f",
+      "call": 5,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "observation_state",
+      "seconds": 26.147,
+      "returncode": 0,
+      "prompt_sha256": "deb7f0208721df3345226d8383c2ea2a5547ab01bfcdeb60378e77714efefb26",
+      "call": 6,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "agent_action",
+      "seconds": 29.167,
+      "returncode": 0,
+      "prompt_sha256": "082aec6bc029461be21401bb0ee61c673a8326085fce2ea1081d31c5f1dc4cf9",
+      "call": 7,
+      "threads": 6,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "observation_state",
+      "seconds": 43.149,
+      "returncode": 0,
+      "prompt_sha256": "dc71e0f2468fca661ce052b9cd46ae52ecd6328e66ff890dafd8fd40c0c2639a",
+      "call": 8,
+      "threads": 6,
+      "schema": "compact-state-only"
+    },
+    {
+      "layer": "agent_action",
+      "seconds": 74.102,
+      "returncode": 0,
+      "prompt_sha256": "dad0eb7779a277a684c3bf3ca2286e7867567e0fe62d2f1d7cefe196d7f5c19d",
+      "checkpoint_origin": "independent ACTION step 9 call on same sample/model; 3 CPU threads",
+      "call": 9,
+      "threads": 3,
+      "schema": "compact-original"
+    },
+    {
+      "layer": "observation_state",
+      "seconds": 36.632,
+      "returncode": 0,
+      "prompt_sha256": "fe866ca29fe6d8d1f178706a478a2bc7bfb806945b65ecd4471bea89244badcd",
+      "call": 10,
+      "threads": 6,
+      "schema": "compact-state-only"
+    },
+    {
+      "layer": "agent_action",
+      "seconds": 58.71,
+      "returncode": 0,
+      "prompt_sha256": "70d7ec97198f09a6bb10545e357acea2996f1aac46fc183e537a456066f350f2",
+      "checkpoint_origin": "independent final ACTION call on same AGENTRISK-605 source and same Qwen3 GGUF; 3 CPU threads",
+      "call": 11,
+      "threads": 3,
+      "schema": "compact-original"
+    }
+  ],
+  "notes": "Resumed accepted checkpoints. Earlier failed/incomplete runs excluded from accepted counts and described in PILOT_REVIEW.md."
+}

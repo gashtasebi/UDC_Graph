@@ -12,6 +12,7 @@ def main():
     p.add_argument("--gguf",type=Path,help="Offline Qwen3 GGUF via llama.cpp")
     p.add_argument("--llama-executable",default="llama-completion")
     p.add_argument("--threads",type=int,default=6)
+    p.add_argument("--resume",action="store_true",help="Reuse accepted local GGUF checkpoints in output directory")
     p.add_argument("--limit",type=int,default=1)
     p.add_argument("--example-id")
     args=p.parse_args()
@@ -24,7 +25,7 @@ def main():
         if args.example_id and record["example_id"]!=args.example_id: continue
         if args.gguf:
             from llamacpp import LlamaCpp
-            extractor=LlamaCpp(args.gguf,args.llama_executable,args.threads,args.output/f"logs-{count+1:04d}")
+            extractor=LlamaCpp(args.gguf,args.llama_executable,args.threads,args.output/f"logs-{count+1:04d}",resume=args.resume)
         else:
             extractor=Ollama(args.model)
         result=run(record,extractor)
