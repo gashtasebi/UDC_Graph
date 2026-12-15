@@ -1,0 +1,7 @@
+{
+  "qualification": "Desktop disconnected before run finished; one accepted case retained; incomplete attempts not counted as final outcomes.",
+  "observed_attempt_lines": [
+    "AGENTRISK-383 accepted None 147.523",
+    "AGENTRISK-519 rejected TimeoutExpired 240.094"
+  ]
+}

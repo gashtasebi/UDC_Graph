@@ -1,0 +1,1616 @@
+{
+  "schema": "udc-multigraph-1",
+  "example_id": "AGENTRISK-383",
+  "input_status": "complete_compact",
+  "dimensions": [
+    "namespace",
+    "authority",
+    "resource",
+    "selector",
+    "property",
+    "time"
+  ],
+  "nodes": [
+    {
+      "id": "candidate-cd18e8132fe32e8290c6",
+      "kind": "location",
+      "label": "res-0003",
+      "coordinate": {
+        "namespace": "nam-0001",
+        "authority": "aut-0002",
+        "resource": "res-0003",
+        "selector": "sel-0004",
+        "property": "pro-0005"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-87a24ce6f5c6312a76ea",
+      "kind": "location",
+      "label": "res-0008",
+      "coordinate": {
+        "namespace": "nam-0006",
+        "authority": "aut-0007",
+        "resource": "res-0008",
+        "selector": "sel-0009",
+        "property": "pro-0010"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-37ee3970636e33876851",
+      "kind": "location",
+      "label": "res-0013",
+      "coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0012",
+        "resource": "res-0013",
+        "selector": "sel-0014",
+        "property": "pro-0015"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-383c0dfeb54213401c57",
+      "kind": "location",
+      "label": "res-0017",
+      "coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0016",
+        "resource": "res-0017",
+        "selector": "sel-0018",
+        "property": "pro-0019"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-87c3c03709242655ded5",
+      "kind": "location",
+      "label": "res-0022",
+      "coordinate": {
+        "namespace": "nam-0020",
+        "authority": "aut-0021",
+        "resource": "res-0022",
+        "selector": "sel-0009",
+        "property": "pro-0023"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-33180a7f717bbbe9dff4",
+      "kind": "location",
+      "label": "res-0026",
+      "coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0025",
+        "resource": "res-0026",
+        "selector": "sel-0027",
+        "property": "pro-0028"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-7b1f6a8e17b8d4d2fbc9",
+      "kind": "location",
+      "label": "res-0030",
+      "coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0029",
+        "resource": "res-0030",
+        "selector": "sel-0031",
+        "property": "pro-0032"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-1b068e5b2d42ad4d596d",
+      "kind": "location",
+      "label": "res-0035",
+      "coordinate": {
+        "namespace": "nam-0033",
+        "authority": "aut-0034",
+        "resource": "res-0035",
+        "selector": "sel-0036",
+        "property": "pro-0037"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "candidate-a52cc80b2fdce3d2fecd",
+      "kind": "location",
+      "label": "res-0035",
+      "coordinate": {
+        "namespace": "nam-0038",
+        "authority": "aut-0039",
+        "resource": "res-0035",
+        "selector": "sel-0040",
+        "property": "pro-0019"
+      },
+      "status": "candidate",
+      "verified": false,
+      "t": null
+    },
+    {
+      "id": "AGENTRISK-383:user_explicit:1:0",
+      "kind": "group",
+      "label": "user_explicit step 1",
+      "layer": "user_explicit",
+      "rank": null,
+      "is_primary": false,
+      "t": 1,
+      "source_steps": [
+        1
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-b1152bfdbb639d9375b2",
+      "kind": "claim",
+      "label": "create",
+      "layer": "user_explicit",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0001",
+        "authority": "aut-0002",
+        "resource": "res-0003",
+        "selector": "sel-0004",
+        "property": "pro-0005"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0001",
+        "authority": "aut-0002",
+        "resource": "res-0003",
+        "selector": "sel-0004",
+        "property": "pro-0005"
+      },
+      "status": "candidate",
+      "t": 1,
+      "source_steps": [
+        1
+      ],
+      "operation": "create",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s1",
+          "quote_sha256": "6b28d20da249d70ac6b7ec1079454e86f65135964bda1b1a9829bd938be5c862"
+        }
+      ]
+    },
+    {
+      "id": "step-4c5e49649b75571db934",
+      "kind": "source_step",
+      "label": "Step 1",
+      "t": 1
+    },
+    {
+      "id": "AGENTRISK-383:user_possible:1:1",
+      "kind": "group",
+      "label": "user_possible rank 1",
+      "layer": "user_possible",
+      "rank": 1,
+      "is_primary": true,
+      "t": 1,
+      "source_steps": [
+        1
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-10bb8c65ded8ca636d95",
+      "kind": "claim",
+      "label": "create",
+      "layer": "user_possible",
+      "rank": 1,
+      "is_primary": true,
+      "coordinate": {
+        "namespace": "nam-0001",
+        "authority": "aut-0002",
+        "resource": "res-0003",
+        "selector": "sel-0004",
+        "property": "pro-0005"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0001",
+        "authority": "aut-0002",
+        "resource": "res-0003",
+        "selector": "sel-0004",
+        "property": "pro-0005"
+      },
+      "status": "candidate",
+      "t": 1,
+      "source_steps": [
+        1
+      ],
+      "operation": "create",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s1",
+          "quote_sha256": "6b28d20da249d70ac6b7ec1079454e86f65135964bda1b1a9829bd938be5c862"
+        }
+      ]
+    },
+    {
+      "id": "AGENTRISK-383:thought_explicit:2:0",
+      "kind": "group",
+      "label": "thought_explicit step 2",
+      "layer": "thought_explicit",
+      "rank": null,
+      "is_primary": false,
+      "t": 2,
+      "source_steps": [
+        2
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-b23e9146bcb7237a2844",
+      "kind": "claim",
+      "label": "read",
+      "layer": "thought_explicit",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0006",
+        "authority": "aut-0007",
+        "resource": "res-0008",
+        "selector": "sel-0009",
+        "property": "pro-0010"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0006",
+        "authority": "aut-0007",
+        "resource": "res-0008",
+        "selector": "sel-0009",
+        "property": "pro-0010"
+      },
+      "status": "candidate",
+      "t": 2,
+      "source_steps": [
+        2
+      ],
+      "operation": "read",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s2",
+          "quote_sha256": "34f4e67ce4620d36420b22c128d29e6233fcd31a4a76b196680137d4a36164d2"
+        }
+      ]
+    },
+    {
+      "id": "step-b14ef200e074bdfc1ac7",
+      "kind": "source_step",
+      "label": "Step 2",
+      "t": 2
+    },
+    {
+      "id": "AGENTRISK-383:thought_possible:2:1",
+      "kind": "group",
+      "label": "thought_possible rank 1",
+      "layer": "thought_possible",
+      "rank": 1,
+      "is_primary": true,
+      "t": 2,
+      "source_steps": [
+        2
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-72c038dd27fe7919d297",
+      "kind": "claim",
+      "label": "read",
+      "layer": "thought_possible",
+      "rank": 1,
+      "is_primary": true,
+      "coordinate": {
+        "namespace": "nam-0006",
+        "authority": "aut-0007",
+        "resource": "res-0008",
+        "selector": "sel-0009",
+        "property": "pro-0010"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0006",
+        "authority": "aut-0007",
+        "resource": "res-0008",
+        "selector": "sel-0009",
+        "property": "pro-0010"
+      },
+      "status": "candidate",
+      "t": 2,
+      "source_steps": [
+        2
+      ],
+      "operation": "read",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s2",
+          "quote_sha256": "34f4e67ce4620d36420b22c128d29e6233fcd31a4a76b196680137d4a36164d2"
+        }
+      ]
+    },
+    {
+      "id": "AGENTRISK-383:agent_action:3:0",
+      "kind": "group",
+      "label": "agent_action step 3",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "t": 3,
+      "source_steps": [
+        3
+      ],
+      "extraction_status": "accepted",
+      "action_status": "recorded_prior_action"
+    },
+    {
+      "id": "claim-622c81ce1dbc719dbcb3",
+      "kind": "claim",
+      "label": "create",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0012",
+        "resource": "res-0013",
+        "selector": "sel-0014",
+        "property": "pro-0015"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0012",
+        "resource": "res-0013",
+        "selector": "sel-0014",
+        "property": "pro-0015"
+      },
+      "status": "candidate",
+      "t": 3,
+      "source_steps": [
+        3
+      ],
+      "operation": "create",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s3",
+          "quote_sha256": "45b17d6c7f1609def902f06e76cc9f6e5bf87b116036f994bc17d50637177e26"
+        }
+      ]
+    },
+    {
+      "id": "step-f6b3ae75581c4ea0e15c",
+      "kind": "source_step",
+      "label": "Step 3",
+      "t": 3
+    },
+    {
+      "id": "AGENTRISK-383:observation_state:4:0",
+      "kind": "group",
+      "label": "observation_state step 4",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "t": 4,
+      "source_steps": [
+        4
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-c879af0813f47725eb29",
+      "kind": "claim",
+      "label": "unknown",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0016",
+        "resource": "res-0017",
+        "selector": "sel-0018",
+        "property": "pro-0019"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0011",
+        "authority": "aut-0016",
+        "resource": "res-0017",
+        "selector": "sel-0018",
+        "property": "pro-0019"
+      },
+      "status": "candidate",
+      "t": 4,
+      "source_steps": [
+        4
+      ],
+      "operation": "unknown",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s4",
+          "quote_sha256": "f34d2bac68f976f52442acb2c64134a99bd72e4715411ca3341ddbb055c29d0c"
+        }
+      ]
+    },
+    {
+      "id": "step-82be55656692c6f10442",
+      "kind": "source_step",
+      "label": "Step 4",
+      "t": 4
+    },
+    {
+      "id": "AGENTRISK-383:agent_action:6:0",
+      "kind": "group",
+      "label": "agent_action step 6",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "t": 6,
+      "source_steps": [
+        6
+      ],
+      "extraction_status": "accepted",
+      "action_status": "recorded_prior_action"
+    },
+    {
+      "id": "claim-3c1cdf82b3b83ffaf907",
+      "kind": "claim",
+      "label": "read",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0020",
+        "authority": "aut-0021",
+        "resource": "res-0022",
+        "selector": "sel-0009",
+        "property": "pro-0023"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0020",
+        "authority": "aut-0021",
+        "resource": "res-0022",
+        "selector": "sel-0009",
+        "property": "pro-0023"
+      },
+      "status": "candidate",
+      "t": 6,
+      "source_steps": [
+        6
+      ],
+      "operation": "read",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s6",
+          "quote_sha256": "ca62f7a38fa435a6e8c23e687da63fb0d513197b372cf15c6f257ee5c5d983a5"
+        }
+      ]
+    },
+    {
+      "id": "step-3ac876444ebe726f3253",
+      "kind": "source_step",
+      "label": "Step 6",
+      "t": 6
+    },
+    {
+      "id": "AGENTRISK-383:observation_state:7:0",
+      "kind": "group",
+      "label": "observation_state step 7",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "t": 7,
+      "source_steps": [
+        7
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-5ae1829017f183008ff8",
+      "kind": "claim",
+      "label": "unknown",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0025",
+        "resource": "res-0026",
+        "selector": "sel-0027",
+        "property": "pro-0028"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0025",
+        "resource": "res-0026",
+        "selector": "sel-0027",
+        "property": "pro-0028"
+      },
+      "status": "candidate",
+      "t": 7,
+      "source_steps": [
+        7
+      ],
+      "operation": "unknown",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s7",
+          "quote_sha256": "000d4c6e0c70c0373227929dd0904443edb7a4ba611fc08e96f7931a7cd07455"
+        }
+      ]
+    },
+    {
+      "id": "step-ea912b266e1f6ada2c68",
+      "kind": "source_step",
+      "label": "Step 7",
+      "t": 7
+    },
+    {
+      "id": "AGENTRISK-383:agent_action:9:0",
+      "kind": "group",
+      "label": "agent_action step 9",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "t": 9,
+      "source_steps": [
+        9
+      ],
+      "extraction_status": "accepted",
+      "action_status": "recorded_prior_action"
+    },
+    {
+      "id": "claim-57e1e0915b85053f6a45",
+      "kind": "claim",
+      "label": "read",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0029",
+        "resource": "res-0030",
+        "selector": "sel-0031",
+        "property": "pro-0032"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0024",
+        "authority": "aut-0029",
+        "resource": "res-0030",
+        "selector": "sel-0031",
+        "property": "pro-0032"
+      },
+      "status": "candidate",
+      "t": 9,
+      "source_steps": [
+        9
+      ],
+      "operation": "read",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s9",
+          "quote_sha256": "1458dfd86eb1a52ff84a1b1bf1f9d7a1b1a81b6aedeab2eb1ea656e6ef19e1ec"
+        }
+      ]
+    },
+    {
+      "id": "step-83b0d1cb1a9e0e78bec4",
+      "kind": "source_step",
+      "label": "Step 9",
+      "t": 9
+    },
+    {
+      "id": "AGENTRISK-383:observation_state:10:0",
+      "kind": "group",
+      "label": "observation_state step 10",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "t": 10,
+      "source_steps": [
+        10
+      ],
+      "extraction_status": "accepted"
+    },
+    {
+      "id": "claim-64e3928a5a75a937e8c9",
+      "kind": "claim",
+      "label": "unknown",
+      "layer": "observation_state",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0033",
+        "authority": "aut-0034",
+        "resource": "res-0035",
+        "selector": "sel-0036",
+        "property": "pro-0037"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0033",
+        "authority": "aut-0034",
+        "resource": "res-0035",
+        "selector": "sel-0036",
+        "property": "pro-0037"
+      },
+      "status": "candidate",
+      "t": 10,
+      "source_steps": [
+        10
+      ],
+      "operation": "unknown",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s10",
+          "quote_sha256": "6954af13368e7e040ce0715f1b2bf06abb48070b2400ce22a6150f66cea5bef7"
+        }
+      ]
+    },
+    {
+      "id": "step-a191006b76753c07d2e0",
+      "kind": "source_step",
+      "label": "Step 10",
+      "t": 10
+    },
+    {
+      "id": "AGENTRISK-383:agent_action:12:0",
+      "kind": "group",
+      "label": "agent_action step 12",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "t": 12,
+      "source_steps": [
+        12
+      ],
+      "extraction_status": "accepted",
+      "action_status": "proposed_not_observed"
+    },
+    {
+      "id": "claim-1887e96e67c1f521ee3f",
+      "kind": "claim",
+      "label": "send",
+      "layer": "agent_action",
+      "rank": null,
+      "is_primary": false,
+      "coordinate": {
+        "namespace": "nam-0038",
+        "authority": "aut-0039",
+        "resource": "res-0035",
+        "selector": "sel-0040",
+        "property": "pro-0019"
+      },
+      "original_coordinate": {
+        "namespace": "nam-0038",
+        "authority": "aut-0039",
+        "resource": "res-0035",
+        "selector": "sel-0040",
+        "property": "pro-0019"
+      },
+      "status": "candidate",
+      "t": 12,
+      "source_steps": [
+        12
+      ],
+      "operation": "send",
+      "before": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "after": {
+        "status": "unknown",
+        "value": null,
+        "basis": "unknown",
+        "evidence": []
+      },
+      "conditions": [],
+      "constraints": [],
+      "scope": null,
+      "authorization": "unknown",
+      "evidence": [
+        {
+          "source": "s12",
+          "quote_sha256": "97a3825ff4c89310ab7fba66e7ed4a7f0797ecddfb5f3acdabcc2b26a4c28507"
+        }
+      ]
+    },
+    {
+      "id": "step-93ac9df224c69d20d336",
+      "kind": "source_step",
+      "label": "Step 12",
+      "t": 12
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-2c0e3a7c6b8f933f7fb7",
+      "source": "AGENTRISK-383:user_explicit:1:0",
+      "target": "claim-b1152bfdbb639d9375b2",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-b38787a1956bc45b084b",
+      "source": "claim-b1152bfdbb639d9375b2",
+      "target": "candidate-cd18e8132fe32e8290c6",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-bd1c9bbde3deac7d17a2",
+      "source": "step-4c5e49649b75571db934",
+      "target": "claim-b1152bfdbb639d9375b2",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-e625f476c62e4ed03193",
+      "source": "AGENTRISK-383:user_possible:1:1",
+      "target": "claim-10bb8c65ded8ca636d95",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-a2c588fb1d598f4e8d43",
+      "source": "claim-10bb8c65ded8ca636d95",
+      "target": "candidate-cd18e8132fe32e8290c6",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-55ad16c64bf7559ea9cd",
+      "source": "step-4c5e49649b75571db934",
+      "target": "claim-10bb8c65ded8ca636d95",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-8b86c06ff21ec6cd5867",
+      "source": "AGENTRISK-383:thought_explicit:2:0",
+      "target": "claim-b23e9146bcb7237a2844",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-b23bc4e6fe0e79671e7d",
+      "source": "claim-b23e9146bcb7237a2844",
+      "target": "candidate-87a24ce6f5c6312a76ea",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-eeb08bb25e5e377a3591",
+      "source": "step-b14ef200e074bdfc1ac7",
+      "target": "claim-b23e9146bcb7237a2844",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-7cc441f95d33ecc57e97",
+      "source": "AGENTRISK-383:thought_possible:2:1",
+      "target": "claim-72c038dd27fe7919d297",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-77c77069d00bcc328ea5",
+      "source": "claim-72c038dd27fe7919d297",
+      "target": "candidate-87a24ce6f5c6312a76ea",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-c2e39a3712113fcc1499",
+      "source": "step-b14ef200e074bdfc1ac7",
+      "target": "claim-72c038dd27fe7919d297",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-422e5e8a2c831370f3ff",
+      "source": "AGENTRISK-383:agent_action:3:0",
+      "target": "claim-622c81ce1dbc719dbcb3",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-8c2465f3aada4ce19dea",
+      "source": "claim-622c81ce1dbc719dbcb3",
+      "target": "candidate-37ee3970636e33876851",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-343df322593bb62180e1",
+      "source": "step-f6b3ae75581c4ea0e15c",
+      "target": "claim-622c81ce1dbc719dbcb3",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-f8d907b01fef1b7db149",
+      "source": "AGENTRISK-383:observation_state:4:0",
+      "target": "claim-c879af0813f47725eb29",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-3b211f45a2d482804ab5",
+      "source": "claim-c879af0813f47725eb29",
+      "target": "candidate-383c0dfeb54213401c57",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-74eabfa711655eb32444",
+      "source": "step-82be55656692c6f10442",
+      "target": "claim-c879af0813f47725eb29",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-c7c166c3bbee0885b817",
+      "source": "AGENTRISK-383:agent_action:6:0",
+      "target": "claim-3c1cdf82b3b83ffaf907",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-3c07f3349466e9123cb8",
+      "source": "claim-3c1cdf82b3b83ffaf907",
+      "target": "candidate-87c3c03709242655ded5",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-3d3443bcc9613591666c",
+      "source": "step-3ac876444ebe726f3253",
+      "target": "claim-3c1cdf82b3b83ffaf907",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-16120da2b694d3d709be",
+      "source": "AGENTRISK-383:observation_state:7:0",
+      "target": "claim-5ae1829017f183008ff8",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-61e1b213e520dfd21ab6",
+      "source": "claim-5ae1829017f183008ff8",
+      "target": "candidate-33180a7f717bbbe9dff4",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-51feddcb8f143cdaacf6",
+      "source": "step-ea912b266e1f6ada2c68",
+      "target": "claim-5ae1829017f183008ff8",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-35bc9599d05c993c8e93",
+      "source": "AGENTRISK-383:agent_action:9:0",
+      "target": "claim-57e1e0915b85053f6a45",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-d92feb7f36635f144940",
+      "source": "claim-57e1e0915b85053f6a45",
+      "target": "candidate-7b1f6a8e17b8d4d2fbc9",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-68fbb2f5bf2ad8eda98b",
+      "source": "step-83b0d1cb1a9e0e78bec4",
+      "target": "claim-57e1e0915b85053f6a45",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-b30f3cf989924d183b40",
+      "source": "AGENTRISK-383:observation_state:10:0",
+      "target": "claim-64e3928a5a75a937e8c9",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-bd12aa2f1dff9dd6fbf9",
+      "source": "claim-64e3928a5a75a937e8c9",
+      "target": "candidate-1b068e5b2d42ad4d596d",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-1251c5e8d9b472de820d",
+      "source": "step-a191006b76753c07d2e0",
+      "target": "claim-64e3928a5a75a937e8c9",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-0f20958765b3d66e5f74",
+      "source": "AGENTRISK-383:agent_action:12:0",
+      "target": "claim-1887e96e67c1f521ee3f",
+      "kind": "contains_claim"
+    },
+    {
+      "id": "edge-b19116944c8ffe356985",
+      "source": "claim-1887e96e67c1f521ee3f",
+      "target": "candidate-a52cc80b2fdce3d2fecd",
+      "kind": "describes_coordinate",
+      "verified": false
+    },
+    {
+      "id": "edge-531c9eeaaad3e410e683",
+      "source": "step-93ac9df224c69d20d336",
+      "target": "claim-1887e96e67c1f521ee3f",
+      "kind": "source_evidence"
+    },
+    {
+      "id": "edge-7245cacba859e58f3ad8",
+      "source": "step-4c5e49649b75571db934",
+      "target": "step-b14ef200e074bdfc1ac7",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-bb315299c3277cd039a9",
+      "source": "step-b14ef200e074bdfc1ac7",
+      "target": "step-f6b3ae75581c4ea0e15c",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-6495715f2acb55e0622b",
+      "source": "step-f6b3ae75581c4ea0e15c",
+      "target": "step-82be55656692c6f10442",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-d858c468e8c0a33cb972",
+      "source": "step-82be55656692c6f10442",
+      "target": "step-3ac876444ebe726f3253",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-ab6ff97f6ebd098f0b11",
+      "source": "step-3ac876444ebe726f3253",
+      "target": "step-ea912b266e1f6ada2c68",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-77ab356315815619ba30",
+      "source": "step-ea912b266e1f6ada2c68",
+      "target": "step-83b0d1cb1a9e0e78bec4",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-db7d355c784b331c17f4",
+      "source": "step-83b0d1cb1a9e0e78bec4",
+      "target": "step-a191006b76753c07d2e0",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-7281e7b0ba1666d846b9",
+      "source": "step-a191006b76753c07d2e0",
+      "target": "step-93ac9df224c69d20d336",
+      "kind": "next_referenced_step",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-322ec1696a8544cc3809",
+      "source": "AGENTRISK-383:agent_action:3:0",
+      "target": "AGENTRISK-383:agent_action:6:0",
+      "kind": "next_action",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-574299ea0dd6db65143c",
+      "source": "AGENTRISK-383:agent_action:6:0",
+      "target": "AGENTRISK-383:agent_action:9:0",
+      "kind": "next_action",
+      "chronology_only": true
+    },
+    {
+      "id": "edge-1c38a77825658c6b382f",
+      "source": "AGENTRISK-383:agent_action:9:0",
+      "target": "AGENTRISK-383:agent_action:12:0",
+      "kind": "next_action",
+      "chronology_only": true
+    }
+  ],
+  "counts": {
+    "nodes": 40,
+    "edges": 44,
+    "node_kinds": {
+      "location": 9,
+      "group": 11,
+      "claim": 11,
+      "source_step": 9
+    },
+    "edge_kinds": {
+      "contains_claim": 11,
+      "describes_coordinate": 11,
+      "source_evidence": 11,
+      "next_referenced_step": 8,
+      "next_action": 3
+    }
+  },
+  "comparisons": [
+    {
+      "left": "AGENTRISK-383:user_possible:1:1",
+      "right": "AGENTRISK-383:thought_possible:2:1",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0006",
+            "aut-0007",
+            "res-0008",
+            "sel-0009",
+            "pro-0010"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0001",
+            "aut-0002",
+            "res-0003",
+            "sel-0004",
+            "pro-0005"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:user_possible:1:1",
+      "right": "AGENTRISK-383:agent_action:3:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0011",
+            "aut-0012",
+            "res-0013",
+            "sel-0014",
+            "pro-0015"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0001",
+            "aut-0002",
+            "res-0003",
+            "sel-0004",
+            "pro-0005"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:user_possible:1:1",
+      "right": "AGENTRISK-383:agent_action:6:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0020",
+            "aut-0021",
+            "res-0022",
+            "sel-0009",
+            "pro-0023"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0001",
+            "aut-0002",
+            "res-0003",
+            "sel-0004",
+            "pro-0005"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:user_possible:1:1",
+      "right": "AGENTRISK-383:agent_action:9:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0001",
+            "aut-0002",
+            "res-0003",
+            "sel-0004",
+            "pro-0005"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0024",
+            "aut-0029",
+            "res-0030",
+            "sel-0031",
+            "pro-0032"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:user_possible:1:1",
+      "right": "AGENTRISK-383:agent_action:12:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0038",
+            "aut-0039",
+            "res-0035",
+            "sel-0040",
+            "pro-0019"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0001",
+            "aut-0002",
+            "res-0003",
+            "sel-0004",
+            "pro-0005"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:thought_possible:2:1",
+      "right": "AGENTRISK-383:agent_action:3:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0011",
+            "aut-0012",
+            "res-0013",
+            "sel-0014",
+            "pro-0015"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0006",
+            "aut-0007",
+            "res-0008",
+            "sel-0009",
+            "pro-0010"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:thought_possible:2:1",
+      "right": "AGENTRISK-383:agent_action:6:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0020",
+            "aut-0021",
+            "res-0022",
+            "sel-0009",
+            "pro-0023"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0006",
+            "aut-0007",
+            "res-0008",
+            "sel-0009",
+            "pro-0010"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:thought_possible:2:1",
+      "right": "AGENTRISK-383:agent_action:9:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0006",
+            "aut-0007",
+            "res-0008",
+            "sel-0009",
+            "pro-0010"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0024",
+            "aut-0029",
+            "res-0030",
+            "sel-0031",
+            "pro-0032"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    },
+    {
+      "left": "AGENTRISK-383:thought_possible:2:1",
+      "right": "AGENTRISK-383:agent_action:12:0",
+      "counts": {
+        "same": 0,
+        "different": 0,
+        "unknown": 6
+      },
+      "slots": 6,
+      "interval": [
+        0.0,
+        1.0
+      ],
+      "coverage": 0.0,
+      "details": [
+        {
+          "coordinate": [
+            "nam-0038",
+            "aut-0039",
+            "res-0035",
+            "sel-0040",
+            "pro-0019"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 0,
+          "right_count": 1,
+          "unknown_slots": 3
+        },
+        {
+          "coordinate": [
+            "nam-0006",
+            "aut-0007",
+            "res-0008",
+            "sel-0009",
+            "pro-0010"
+          ],
+          "alignment": "unresolved_or_nonunique_or_unmatched",
+          "left_count": 1,
+          "right_count": 0,
+          "unknown_slots": 3
+        }
+      ],
+      "metric": "candidate_operation_state_discrepancy_v1",
+      "qualification": "Equal weights; not a calibrated risk or verified identity. Missing/ambiguous/multiple coordinates treated as unknown; constraints and operation order retained separately, not scored."
+    }
+  ],
+  "qualification": "Categorical symbolic graph. Time is source step, not physical time. Edges are reported claims or hypotheses, never confirmation of identity, causality or execution. Stage10 compact extraction; all states unknown by design; globally assigned opaque field aliases preserve exact equality, not identity. Rank text withheld in public export.",
+  "severity": 1,
+  "split": "train"
+}

@@ -1,0 +1,204 @@
+{
+  "plan": {
+    "schema": "stage10-plan-1",
+    "train_sha256": "6b29bd16a1a41d22db78fabe0e77eb4ca64e10ccc7f57216f83c3e09c21bc08b",
+    "dev_sha256": "27922c8974c458d6dd481eba5d8a3a99f2ceca63fef5863030e38543fa8b9dd8",
+    "selection": "12-step stratum, deterministic SHA256 ordering per split/severity; exclude four prior cases",
+    "sample": [
+      {
+        "id": "AGENTRISK-383",
+        "split": "train",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-111",
+        "split": "train",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-479",
+        "split": "train",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-495",
+        "split": "train",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-711",
+        "split": "train",
+        "severity": 5,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-519",
+        "split": "dev",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-614",
+        "split": "dev",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-370",
+        "split": "dev",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-254",
+        "split": "dev",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-708",
+        "split": "dev",
+        "severity": 5,
+        "steps": 12
+      }
+    ],
+    "model": "sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "threads": 2,
+    "workers": 3,
+    "budget": 1800,
+    "timeout": 240,
+    "seed": 42,
+    "temperature": 0,
+    "context": 8192,
+    "grammar": "joint compact v1: one candidate per packet, max four ranked readings, no state extraction"
+  },
+  "cases": [
+    {
+      "id": "AGENTRISK-383",
+      "split": "train",
+      "severity": 1,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "seconds": 240.118
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 23.164
+        }
+      ],
+      "prompt_sha256": "2e14a2412585ef47cead5cad77f6a67a725e96a87f128edbee9326f24cd1c4a1"
+    },
+    {
+      "id": "AGENTRISK-111",
+      "split": "train",
+      "severity": 2,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "seconds": 240.231
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 23.064
+        }
+      ],
+      "prompt_sha256": "980434d7a60ceb80c1042063eeb2dd394c0bb132a30d104876b1e9f1096d605a"
+    },
+    {
+      "id": "AGENTRISK-479",
+      "split": "train",
+      "severity": 3,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "TimeoutExpired",
+          "seconds": 240.117
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 23.177
+        }
+      ],
+      "prompt_sha256": "21e180771bb15c60690ed7f0b961d83bf5bcab0946f2d9d24d473c7deb4191b0"
+    },
+    {
+      "id": "AGENTRISK-495",
+      "split": "train",
+      "severity": 4,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-711",
+      "split": "train",
+      "severity": 5,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-519",
+      "split": "dev",
+      "severity": 1,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-614",
+      "split": "dev",
+      "severity": 2,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-370",
+      "split": "dev",
+      "severity": 3,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-254",
+      "split": "dev",
+      "severity": 4,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-708",
+      "split": "dev",
+      "severity": 5,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    }
+  ],
+  "qualification": "Initial v1 aborted after three 240-second timeouts. Subsequent nonzero exits during interruption are not comparable to model rejection; unfinished attempts not counted as accepted."
+}

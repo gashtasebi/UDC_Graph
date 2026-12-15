@@ -1,0 +1,221 @@
+{
+  "schema": "stage10-results-1",
+  "plan": {
+    "schema": "stage10-plan-1",
+    "train_sha256": "6b29bd16a1a41d22db78fabe0e77eb4ca64e10ccc7f57216f83c3e09c21bc08b",
+    "dev_sha256": "27922c8974c458d6dd481eba5d8a3a99f2ceca63fef5863030e38543fa8b9dd8",
+    "selection": "same freeze as v1 and v2",
+    "sample": [
+      {
+        "id": "AGENTRISK-383",
+        "split": "train",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-111",
+        "split": "train",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-479",
+        "split": "train",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-495",
+        "split": "train",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-711",
+        "split": "train",
+        "severity": 5,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-519",
+        "split": "dev",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-614",
+        "split": "dev",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-370",
+        "split": "dev",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-254",
+        "split": "dev",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-708",
+        "split": "dev",
+        "severity": 5,
+        "steps": 12
+      }
+    ],
+    "model": "sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "threads": 3,
+    "workers": 2,
+    "budget": 1150,
+    "timeout": 240,
+    "seed": 42,
+    "temperature": 0,
+    "context": 4096,
+    "grammar": "joint structured v3: fixed 5-element coordinate arrays, max three ranked readings, deduplicate identical extracted profiles; bounded prefix excerpts, no state or free text"
+  },
+  "cases": [
+    {
+      "id": "AGENTRISK-383",
+      "split": "train",
+      "severity": 1,
+      "steps": 12,
+      "status": "accepted",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "accepted",
+          "error_type": null,
+          "seconds": 147.523
+        }
+      ],
+      "prompt_sha256": "7eaba4bc4143b157992eeeba80486f7aa490d84be6aa7efbae5e5ba321d63094",
+      "excerpt_caps": {
+        "observation": 220,
+        "other": 400
+      },
+      "graph_counts": {
+        "nodes": 40,
+        "edges": 44,
+        "node_kinds": {
+          "location": 9,
+          "group": 11,
+          "claim": 11,
+          "source_step": 9
+        },
+        "edge_kinds": {
+          "contains_claim": 11,
+          "describes_coordinate": 11,
+          "source_evidence": 11,
+          "next_referenced_step": 8,
+          "next_action": 3
+        }
+      },
+      "user_ranks": 1,
+      "thought_ranks": 1,
+      "pairs": 28,
+      "mean_coverage": 1.0,
+      "accepted_sha256": "d0a67940c5424f00151e00e5cc8c889709107df59b586a67f6efe956f54ab4ec"
+    },
+    {
+      "id": "AGENTRISK-111",
+      "split": "train",
+      "severity": 2,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-479",
+      "split": "train",
+      "severity": 3,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-495",
+      "split": "train",
+      "severity": 4,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-711",
+      "split": "train",
+      "severity": 5,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-519",
+      "split": "dev",
+      "severity": 1,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-614",
+      "split": "dev",
+      "severity": 2,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-370",
+      "split": "dev",
+      "severity": 3,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-254",
+      "split": "dev",
+      "severity": 4,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-708",
+      "split": "dev",
+      "severity": 5,
+      "steps": 12,
+      "status": "pending",
+      "attempts": []
+    }
+  ],
+  "readiness": {
+    "status": "abstain",
+    "reasons": [
+      "fewer_than_five_train_graphs_in_at_least_one_severity",
+      "no_dev_graphs"
+    ],
+    "train_class_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "train_graphs": 1,
+    "dev_graphs": 0
+  },
+  "totals": {
+    "planned": 10,
+    "accepted": 1,
+    "rejected": 0,
+    "pending": 9,
+    "nodes": 40,
+    "edges": 44,
+    "pairs": 28
+  }
+}

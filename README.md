@@ -163,3 +163,11 @@ Reproduce: python3 stage08_discrepancy.py; python3 stage08_report.py; python3 st
 Real 568 Train / 143 Dev; role-gap lexical baseline MAE 0.692 vs length-only 0.923.
 No UDC risk calibration: all four UDC graphs are severity 1 and no Dev graph exists.
 Stage09 requires NumPy (see stage09-requirements.txt); no LLM rerun or raw-data publication.
+
+## Stage 10 — Stratified real LLM graph feasibility (checkpoint)
+[Protocol](STAGE10_PROTOCOL.md) · [Current results](STAGE10_RESULTS.md) · [German overview](STAGE10_DE.md) · [Offline graph Explorer](stage10-explorer.html) · [Discrepancy matrix](stage10-matrix.html) · [Summary](stage10-summary.json) · [Risk-level comparison](stage10-results.svg).
+Ten new cases are frozen: one 12-step example per severity for Train and Dev.
+The compact Qwen3-4B local run is resumable, with actual accepted/rejected/pending
+outcomes reported. The public graphs preserve distinct ranks, actions and source
+evidence using opaque coordinate aliases. No state values or risk prediction
+are inferred. See the summary for the current checkpoint; it is not a full run.

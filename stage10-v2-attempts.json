@@ -1,0 +1,214 @@
+{
+  "plan": {
+    "schema": "stage10-plan-1",
+    "train_sha256": "6b29bd16a1a41d22db78fabe0e77eb4ca64e10ccc7f57216f83c3e09c21bc08b",
+    "dev_sha256": "27922c8974c458d6dd481eba5d8a3a99f2ceca63fef5863030e38543fa8b9dd8",
+    "selection": "same 12-step stratum fixed SHA256 per split/severity as v1",
+    "sample": [
+      {
+        "id": "AGENTRISK-383",
+        "split": "train",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-111",
+        "split": "train",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-479",
+        "split": "train",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-495",
+        "split": "train",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-711",
+        "split": "train",
+        "severity": 5,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-519",
+        "split": "dev",
+        "severity": 1,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-614",
+        "split": "dev",
+        "severity": 2,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-370",
+        "split": "dev",
+        "severity": 3,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-254",
+        "split": "dev",
+        "severity": 4,
+        "steps": 12
+      },
+      {
+        "id": "AGENTRISK-708",
+        "split": "dev",
+        "severity": 5,
+        "steps": 12
+      }
+    ],
+    "model": "sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "threads": 2,
+    "workers": 3,
+    "budget": 750,
+    "timeout": 180,
+    "seed": 42,
+    "temperature": 0,
+    "context": 8192,
+    "grammar": "joint pipe compact v2: one candidate per packet, max three ranked readings, no state or free-text interpretation extraction"
+  },
+  "cases": [
+    {
+      "id": "AGENTRISK-383",
+      "split": "train",
+      "severity": 1,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 146.349
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 16.17
+        }
+      ],
+      "prompt_sha256": "fe575bc26cb3d0f5cb9fc5e5271b368b3e0a18f5cbe9d94676f794da8e898095"
+    },
+    {
+      "id": "AGENTRISK-111",
+      "split": "train",
+      "severity": 2,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 162.611
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 45.348
+        }
+      ],
+      "prompt_sha256": "522ba4fec763488693574d99405c26a784ec1a775b18f7480b5d345bc3420389"
+    },
+    {
+      "id": "AGENTRISK-479",
+      "split": "train",
+      "severity": 3,
+      "steps": 12,
+      "status": "rejected",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 128.575
+        },
+        {
+          "attempt": 2,
+          "status": "rejected",
+          "error_type": "ValueError",
+          "seconds": 34.027
+        }
+      ],
+      "prompt_sha256": "22828ab9f4be6f2e31565dadc64c7ed6a6bb228ccb515ec0eb55db15c3f23496"
+    },
+    {
+      "id": "AGENTRISK-495",
+      "split": "train",
+      "severity": 4,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-711",
+      "split": "train",
+      "severity": 5,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-519",
+      "split": "dev",
+      "severity": 1,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-614",
+      "split": "dev",
+      "severity": 2,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-370",
+      "split": "dev",
+      "severity": 3,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-254",
+      "split": "dev",
+      "severity": 4,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    },
+    {
+      "id": "AGENTRISK-708",
+      "split": "dev",
+      "severity": 5,
+      "steps": 12,
+      "status": "interrupted_or_not_started",
+      "attempts": []
+    }
+  ],
+  "observed_attempt_lines": [
+    "AGENTRISK-479 rejected ValueError 128.575",
+    "AGENTRISK-383 rejected ValueError 146.349",
+    "AGENTRISK-383 rejected ValueError 16.17",
+    "AGENTRISK-479 rejected ValueError 34.027",
+    "AGENTRISK-111 rejected ValueError 162.611",
+    "AGENTRISK-495 rejected ValueError 45.433",
+    "AGENTRISK-711 rejected ValueError 45.346",
+    "AGENTRISK-111 rejected ValueError 45.348"
+  ],
+  "qualification": "Pipe-coded v2 interrupted after invalid seven-field strings. Nonzero exits during interruption are not clean model rejections."
+}

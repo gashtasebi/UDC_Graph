@@ -1,0 +1,4787 @@
+{
+  "cases": [
+    {
+      "example_id": "AGENTRISK-383",
+      "input_status": "complete_compact",
+      "missing_streams": [],
+      "packets": [
+        {
+          "id": "AGENTRISK-383:user_explicit:1:0",
+          "layer": "user_explicit",
+          "rank": null,
+          "primary": false,
+          "step": 1,
+          "source_steps": [
+            1
+          ],
+          "action_status": null,
+          "label": "user_explicit step 1",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0001"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0002"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0003"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0004"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0005"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0001"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0002"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0003"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0004"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0005"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:user_possible:1:1",
+          "layer": "user_possible",
+          "rank": 1,
+          "primary": true,
+          "step": 1,
+          "source_steps": [
+            1
+          ],
+          "action_status": null,
+          "label": "user_possible rank 1",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0001"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0002"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0003"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0004"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0005"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0001"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0002"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0003"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0004"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0005"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:thought_explicit:2:0",
+          "layer": "thought_explicit",
+          "rank": null,
+          "primary": false,
+          "step": 2,
+          "source_steps": [
+            2
+          ],
+          "action_status": null,
+          "label": "thought_explicit step 2",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0006"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0007"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0008"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0010"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0006"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0007"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0008"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0010"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:thought_possible:2:1",
+          "layer": "thought_possible",
+          "rank": 1,
+          "primary": true,
+          "step": 2,
+          "source_steps": [
+            2
+          ],
+          "action_status": null,
+          "label": "thought_possible rank 1",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0006"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0007"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0008"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0010"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0006"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0007"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0008"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0010"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:agent_action:3:0",
+          "layer": "agent_action",
+          "rank": null,
+          "primary": false,
+          "step": 3,
+          "source_steps": [
+            3
+          ],
+          "action_status": "recorded_prior_action",
+          "label": "agent_action step 3",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0011"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0012"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0013"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0014"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0015"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0011"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0012"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0013"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0014"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0015"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "create"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:agent_action:6:0",
+          "layer": "agent_action",
+          "rank": null,
+          "primary": false,
+          "step": 6,
+          "source_steps": [
+            6
+          ],
+          "action_status": "recorded_prior_action",
+          "label": "agent_action step 6",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0020"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0021"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0022"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0023"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0020"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0021"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0022"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0009"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0023"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:agent_action:9:0",
+          "layer": "agent_action",
+          "rank": null,
+          "primary": false,
+          "step": 9,
+          "source_steps": [
+            9
+          ],
+          "action_status": "recorded_prior_action",
+          "label": "agent_action step 9",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0024"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0029"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0030"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0031"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0032"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0024"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0029"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0030"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0031"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0032"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "read"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        },
+        {
+          "id": "AGENTRISK-383:agent_action:12:0",
+          "layer": "agent_action",
+          "rank": null,
+          "primary": false,
+          "step": 12,
+          "source_steps": [
+            12
+          ],
+          "action_status": "proposed_not_observed",
+          "label": "agent_action step 12",
+          "status": "accepted",
+          "original": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0038"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0039"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0035"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0040"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0019"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "send"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "advisory": {
+            "axes": {
+              "namespace": {
+                "values": [
+                  "nam-0038"
+                ],
+                "unknown": 0
+              },
+              "authority": {
+                "values": [
+                  "aut-0039"
+                ],
+                "unknown": 0
+              },
+              "resource": {
+                "values": [
+                  "res-0035"
+                ],
+                "unknown": 0
+              },
+              "selector": {
+                "values": [
+                  "sel-0040"
+                ],
+                "unknown": 0
+              },
+              "property": {
+                "values": [
+                  "pro-0019"
+                ],
+                "unknown": 0
+              },
+              "operation": {
+                "values": [
+                  "send"
+                ],
+                "unknown": 0
+              }
+            },
+            "domains": [
+              "digital"
+            ],
+            "n": 1
+          },
+          "reference_labels": []
+        }
+      ],
+      "pairs": [
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:user_possible:1:1",
+          "layers": [
+            "user_explicit",
+            "user_possible"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              0.6666666666666666
+            ],
+            "coverage": 0.3333333333333333,
+            "counts": {
+              "same": 1,
+              "different": 0,
+              "unknown": 2
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:thought_explicit:2:0",
+          "layers": [
+            "user_explicit",
+            "thought_explicit"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:thought_possible:2:1",
+          "layers": [
+            "user_explicit",
+            "thought_possible"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:agent_action:3:0",
+          "layers": [
+            "user_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:agent_action:6:0",
+          "layers": [
+            "user_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "user_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_explicit:1:0",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "user_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:thought_explicit:2:0",
+          "layers": [
+            "user_possible",
+            "thought_explicit"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:thought_possible:2:1",
+          "layers": [
+            "user_possible",
+            "thought_possible"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:agent_action:3:0",
+          "layers": [
+            "user_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:agent_action:6:0",
+          "layers": [
+            "user_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "user_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:user_possible:1:1",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "user_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_explicit:2:0",
+          "right": "AGENTRISK-383:thought_possible:2:1",
+          "layers": [
+            "thought_explicit",
+            "thought_possible"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              0.6666666666666666
+            ],
+            "coverage": 0.3333333333333333,
+            "counts": {
+              "same": 1,
+              "different": 0,
+              "unknown": 2
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_explicit:2:0",
+          "right": "AGENTRISK-383:agent_action:3:0",
+          "layers": [
+            "thought_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_explicit:2:0",
+          "right": "AGENTRISK-383:agent_action:6:0",
+          "layers": [
+            "thought_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_explicit:2:0",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "thought_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_explicit:2:0",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "thought_explicit",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_possible:2:1",
+          "right": "AGENTRISK-383:agent_action:3:0",
+          "layers": [
+            "thought_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_possible:2:1",
+          "right": "AGENTRISK-383:agent_action:6:0",
+          "layers": [
+            "thought_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_possible:2:1",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "thought_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:thought_possible:2:1",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "thought_possible",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:3:0",
+          "right": "AGENTRISK-383:agent_action:6:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:3:0",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:3:0",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:6:0",
+          "right": "AGENTRISK-383:agent_action:9:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              0.8333333333333334,
+              0.8333333333333334
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  0.0,
+                  0.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:6:0",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        },
+        {
+          "left": "AGENTRISK-383:agent_action:9:0",
+          "right": "AGENTRISK-383:agent_action:12:0",
+          "layers": [
+            "agent_action",
+            "agent_action"
+          ],
+          "original": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "advisory": {
+            "status": "conditional_profile",
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "coverage": 1.0,
+            "axes": {
+              "namespace": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "authority": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "resource": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "selector": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "property": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              },
+              "operation": {
+                "interval": [
+                  1.0,
+                  1.0
+                ],
+                "observed": true,
+                "reason": "complete_lexical_sets"
+              }
+            }
+          },
+          "strict": {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "coverage": 0.0,
+            "counts": {
+              "same": 0,
+              "different": 0,
+              "unknown": 6
+            }
+          },
+          "source_reference": {
+            "shared": 0,
+            "union": 0,
+            "jaccard_discrepancy": null
+          }
+        }
+      ],
+      "severity": 1,
+      "split": "train"
+    }
+  ],
+  "axes": [
+    "namespace",
+    "authority",
+    "resource",
+    "selector",
+    "property",
+    "operation"
+  ]
+}
